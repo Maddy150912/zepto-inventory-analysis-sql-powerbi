@@ -77,6 +77,12 @@ Created the following tables:
 
 ---
 
+## 📊 Dashboard Preview
+
+![Dashboard](dashboard/dashboard_screenshot.png)
+
+---
+
 ## 📈 Key Insights
 
 * Personal Care and Paan Corner categories have higher average prices
