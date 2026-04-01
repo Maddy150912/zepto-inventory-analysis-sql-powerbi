@@ -1,0 +1,1796 @@
+﻿product_id,name,mrp,discounted_selling_price,discount_percent,weight_in_gms,initial_quantity,available_quantity,out_of_stock
+1,"""Godrej Aer Power Pocket - Long Lasting Bathroom Fragrance Fresh Blossom""",55.00,55.00,0.00,10,10,6,0
+2,"""Maggi Magic Cubes, Vegetarian Masala (Free 2 Cubes Inside)""",35.00,34.00,2.00,48,48,6,0
+3,"""Maggi Magic Cubes, Vegetarian Masala""",35.00,34.00,2.00,40,40,1,0
+4,"""Origami Good Karma Paper Serviettes - 100 napkins (1 ply)""",78.00,70.00,10.00,58,1,6,0
+5,24 Mantra Bura Sugar (Demerara),80.00,72.00,10.00,500,500,6,0
+6,24 Mantra Groundnut Oil (Cold Pressed) Pet Bottle,410.00,369.00,10.00,1000,1,6,0
+7,"24 Mantra Mustard Oil (Cold Pressed) ",350.00,312.00,10.00,1000,1,6,0
+8,24 Mantra Organic Besan,95.00,88.00,7.00,500,500,5,0
+9,24 Mantra Organic Black Pepper,170.00,157.00,7.00,100,100,6,0
+10,24 Mantra Organic Brown Sona Masoori Rice,95.00,95.00,0.00,1000,1,6,0
+11,24 Mantra Organic Chana Dal,95.00,89.00,6.00,500,500,5,0
+12,24 Mantra Organic Cumin,70.00,65.00,7.00,100,100,2,0
+13,24 Mantra Organic Cumin Powder,70.00,70.00,0.00,100,100,6,0
+14,24 Mantra Organic Green Moong Dal - Split,135.00,135.00,0.00,500,500,2,0
+15,24 Mantra Organic Jaggery Powder,80.00,68.00,15.00,500,500,6,0
+16,24 Mantra Organic Jowar Flour,70.00,65.00,7.00,500,500,6,0
+17,24 Mantra Organic Masoor Dal - Split,95.00,88.00,7.00,500,500,6,0
+18,24 Mantra Organic Moong Dal,135.00,125.00,7.00,500,500,6,0
+19,24 Mantra Organic Pancharatna Dal - Split,130.00,120.00,7.00,500,500,6,0
+20,24 Mantra Organic Peanuts,135.00,125.00,7.00,500,500,1,0
+21,24 Mantra Organic Puffed Rice,40.00,39.00,2.00,200,200,6,0
+22,24 Mantra Organic Ragi Flour,65.00,52.00,20.00,500,500,4,0
+23,24 Mantra Organic Rajma,145.00,145.00,0.00,500,500,6,0
+24,24 Mantra Organic Red Poha,75.00,69.00,8.00,500,500,1,0
+25,24 Mantra Organic Roasted Bengal Gram Dal,105.00,97.00,7.00,500,500,6,0
+26,24 Mantra Organic Sattu Atta,95.00,95.00,0.00,500,500,6,0
+27,24 Mantra Organic Tur Dal,260.00,208.00,20.00,1000,1,6,0
+28,24 Mantra Organic Tur Dal - Split,130.00,120.00,7.00,500,500,6,0
+29,24 Mantra Organic Urad White Whole,145.00,122.00,15.00,500,500,4,0
+30,"24 Mantra Organic Wheat Daliya ",48.00,47.00,2.00,500,500,2,0
+31,24 Mantra Organic Whole Wheat Atta,64.00,59.00,7.00,1000,1,0,1
+32,24 Mantra Red Chilly Whole,70.00,65.00,7.00,100,100,1,0
+33,24 Mantra Sona Masuri Brown Rice,475.00,423.00,10.00,5000,5,6,0
+34,24 Mantra Sunflower Oil (Cold Pressed) Pet Bottle,390.00,347.00,11.00,1000,1,5,0
+35,24 Mantra Super Grain Quinoa,190.00,190.00,0.00,500,500,4,0
+36,24 Mantra Turmeric Powder,35.00,34.00,2.00,100,100,6,0
+37,A1 Biodegradable Garbage Dustbin Bags,69.00,69.00,0.00,30,30,6,0
+38,Aashirvaad Atta,460.00,399.00,13.00,10000,10,6,0
+39,Aashirvaad Atta With Mutigrains,315.00,287.00,8.00,5000,5,0,1
+40,Aashirvaad Breakfast Instant Mix - Rice Idli,75.00,52.00,30.00,200,200,6,0
+41,Aashirvaad Instant Meals - Khatta Meetha Pohaa With Millets,55.00,38.00,30.00,80,80,5,0
+42,Aashirvaad Instant Mix - Rice Dosa,75.00,52.00,30.00,200,200,6,0
+43,"Aashirvaad Iodised Salt ",22.00,19.00,13.00,1000,1,0,1
+44,Aashirvaad Multigrain Atta,64.00,62.00,3.00,1000,1,2,0
+45,Aashirvaad Select Atta,64.00,64.00,0.00,1000,1,6,0
+46,Aashirvaad Select Sharbati Atta,315.00,283.00,10.00,5000,5,6,0
+47,Aashirvaad Suji Halwa With Jaggery,55.00,38.00,30.00,80,80,6,0
+48,Aashirvaad Suji Halwa With Jaggery,75.00,75.00,0.00,70,70,6,0
+49,Aashirvaad Superior MP Atta,250.00,245.00,2.00,5000,5,6,0
+50,Aashirvaad Superior MP Whole Wheat Atta,53.00,52.00,1.00,1000,1,0,1
+51,Aashirvaad Svasti Cow Ghee Tetra Pack,295.00,295.00,0.00,500,500,6,0
+52,Air Wick Room Air Freshener Spray - Lavender & Lotus,161.00,152.00,5.00,245,245,6,0
+53,Airwick EverFresh Gel Bathroom Air Freshener - Citrus Splash,70.00,63.00,10.00,50,50,6,0
+54,Airwick EverFresh Gel Bathroom Air Freshener - Lavender Dew,70.00,63.00,10.00,50,50,6,0
+55,Airwick Room Air Freshener Spray - Rose & Saffron,161.00,152.00,5.00,245,245,5,0
+56,Airwick Room Air Freshener Spray Cool Water & Aloe Vera,161.00,152.00,5.00,245,245,6,0
+57,Ambi Pur Car Freshener Gel - Relaxing Lavender,299.00,269.00,10.00,75,75,2,0
+58,Amla,32.00,27.00,15.00,250,250,3,0
+59,Amrutanjan Pain Balm Extra Power,100.00,89.00,11.00,28,27,6,0
+60,Amul Butter - Pasteurised,50.00,49.00,2.00,100,100,6,0
+61,Amul Butter - Pasteurised,245.00,240.00,2.00,500,500,6,0
+62,Amul Butter - Pasteurised (School Pack),59.00,57.00,3.00,100,100,6,0
+63,Amul Cheese - Block,245.00,240.00,2.00,500,500,6,0
+64,Amul Cheese - Pepper,85.00,82.00,3.00,200,200,6,0
+65,Amul Cheese - Processed Slices,122.00,120.00,1.00,200,200,6,0
+66,Amul Cheese Sauce Jalapeno,75.00,75.00,0.00,200,200,5,0
+67,Amul Cheese Sauce Mexican Salsa,75.00,72.00,4.00,200,200,1,0
+68,Amul Cheese Slices,71.00,70.00,1.00,100,100,0,1
+69,Amul Cheese Slices,360.00,359.00,0.00,750,750,1,0
+70,Amul Cheese Spread Creamy,85.00,80.00,5.00,180,180,6,0
+71,Amul Cheese Spread Spicy Garlic,85.00,82.00,3.00,200,200,0,1
+72,Amul Cheese Spread Yummy Plain,85.00,85.00,0.00,200,200,0,1
+73,Amul Dark Compound Chocolate Slab,125.00,122.00,2.00,500,500,6,0
+74,Amul Delicious Fat Spread - Cholesterol Free,18.00,17.00,5.00,100,100,6,0
+75,Amul Delicious Fat Spread - Cholesterol Free,88.00,86.00,2.00,500,500,2,0
+76,Amul Fresh Cream,63.00,63.00,0.00,250,250,0,1
+77,Amul Fresh Cream,197.00,191.00,3.00,1000,1,3,0
+78,Amul Frozen Malai Paneer,75.00,73.00,2.00,200,200,6,0
+79,Amul Ghee (Tin),520.00,509.00,2.00,1000,1,6,0
+80,Amul Happy Treats French Fries,68.00,65.00,4.00,425,425,1,0
+81,Amul Lactose Free Milk,25.00,24.00,4.00,250,250,0,1
+82,Amul Lite Spread,40.00,39.00,2.00,100,100,5,0
+83,"Amul Malai Paneer Fresh ",76.00,73.00,3.00,200,200,0,1
+84,Amul Milk Compound Chocolate Slab,110.00,107.00,2.00,500,500,6,0
+85,Amul Mithai Mate Condensed Sweetened Milk,56.00,54.00,3.00,200,200,4,0
+86,Amul Mithai Mate EOE Tin,112.00,109.00,2.00,400,400,6,0
+87,Amul Pizza Cheese - Mozzarella,100.00,99.00,1.00,200,200,0,1
+88,Amul Pizza Cheese Processed,109.00,104.00,4.00,200,200,6,0
+89,Amul Processed Cheese Block,106.00,106.00,0.00,200,200,6,0
+90,Amul Processed Cheese Cubes,106.00,101.00,4.00,200,200,6,0
+91,Amul Pure Ghee (Pouch),255.00,249.00,2.00,500,500,6,0
+92,Amul Pure Ghee (Pouch),505.00,499.00,1.00,1000,1,2,0
+93,Amul Safed Makkhan,235.00,232.00,1.00,500,500,6,0
+94,Amul Slim Trim Skimmed Milk,75.00,75.00,0.00,1000,1,0,1
+95,Amul Spray Infant Milk Food,197.00,193.00,2.00,500,500,6,0
+96,Amul Taaza Toned Homogenised Milk,66.00,64.00,3.00,1000,1,0,1
+97,Amul Unsalted Cooking Butter,245.00,238.00,2.00,500,500,6,0
+98,"Amulya Dairy Whitener ",380.00,372.00,2.00,1000,1,4,0
+99,Apple Kinnaur,142.00,119.00,16.00,232,4,6,0
+100,Apple Royal Gala,189.00,159.00,15.00,232,4,3,0
+101,Apple Shimla,142.00,119.00,16.00,232,4,3,0
+102,Apple Washington,177.00,149.00,15.00,232,4,3,0
+103,Apsara Non Dust Eraser,60.00,54.00,10.00,1160,20,5,0
+104,Arden Desi Eggs,110.00,95.00,13.00,348,6,4,0
+105,Arden Eggs Brown,85.00,79.00,7.00,348,6,4,0
+106,Arden Eggs White,65.00,55.00,15.00,348,6,4,0
+107,Arden Eggs White,97.00,97.00,0.00,696,12,4,0
+108,Ariel Complete Detergent Washing Powder 1 kg + 500 g Free,280.00,263.00,6.00,1500,1,6,0
+109,Ariel Complete Detergent Washing Powder 500 g  + 200 g Free,135.00,135.00,0.00,500,500,6,0
+110,Ariel Matic Front Load Detergent Powder,260.00,260.00,0.00,1000,1,6,0
+111,Ariel Matic Front Load Detergent Washing Powder,800.00,680.00,15.00,3000,3,6,0
+112,Ariel Matic Front Load Liquid Detergent,220.00,220.00,0.00,1000,1,4,0
+113,Ariel Matic Liquid Detergent Front Load,225.00,225.00,0.00,1000,1,6,0
+114,Ariel Matic Liquid Detergent Front Load,250.00,250.00,0.00,1000,1,4,0
+115,Ariel Matic Top Load Detergent Washing Powder,225.00,225.00,0.00,1000,1,6,0
+116,Ariel Matic Top Load Detergent Washing Powder,499.00,499.00,0.00,2000,2,1,0
+117,Aro Aluminium Container with Lid 230 ml,75.00,68.00,9.00,25,25,3,0
+118,Avocado Indian Premium,177.00,149.00,15.00,58,1,3,0
+119,Axe Dark Temptation Men's Deodorant,210.00,194.00,7.00,150,150,5,0
+120,Axe Pulse Men's Deodorant,210.00,210.00,0.00,150,150,6,0
+121,Baby Corn Peeled,35.00,29.00,17.00,250,250,3,0
+122,Baby Potato,19.00,16.00,15.00,500,500,3,0
+123,Baggry's Crunchy Muesli Almond Raisins & Honey,130.00,130.00,0.00,200,200,5,0
+124,Bagrrys Corn Flakes,350.00,350.00,0.00,880,800,6,0
+125,Bagrrys Fruit and Nut Muesli with Cranberries,499.00,499.00,0.00,750,750,5,0
+126,"Bagrry's Fruit Fibre Muesli Mixed Fruit ",595.00,595.00,0.00,1000,1,5,0
+127,Bagrrys Fruit N Fibre Muesli - Strawberry,595.00,595.00,0.00,1000,1,1,0
+128,Bagrrys Fruit N Fibre Muesli Mixed Fruit,330.00,330.00,0.00,500,500,6,0
+129,Bagrrys Muesli Crunchy Fruit & Nut With Cranberries,330.00,297.00,10.00,400,400,6,0
+130,Baidyanath Isabgol,110.00,85.00,22.00,100,100,5,0
+131,Bajaj Almond Drops Hair Oil,67.00,60.00,10.00,100,100,0,1
+132,Bajaj Almond Drops Hair Oil Bottle,130.00,120.00,7.00,200,200,0,1
+133,Baker Street Suji Rusk Large Pack,30.00,27.00,10.00,200,200,6,0
+134,"Bambino Popular Vermicelli ",40.00,39.00,2.00,400,400,3,0
+135,"Banana Elaichi ",58.00,49.00,15.00,348,6,3,0
+136,Banana Leaf,12.00,10.00,16.00,58,1,2,0
+137,Banana Nendran,54.00,45.00,16.00,500,500,6,0
+138,Banana Red,54.00,45.00,16.00,500,500,6,0
+139,Banana Robusta,29.00,24.00,17.00,348,6,3,0
+140,Basil,20.00,17.00,15.00,100,100,3,0
+141,Bauli Moonfills Pack of 4,60.00,54.00,10.00,180,190,6,0
+142,Bauli Moonfils - Vanilla,15.00,15.00,0.00,45,45,0,1
+143,Bauli Moonfils Choco Cream (With Egg),15.00,15.00,0.00,45,45,0,1
+144,Bauli Moonfils Choco Veg Puff Roll,15.00,15.00,0.00,45,45,2,0
+145,Bauli Moonfils Orange Puff Roll,15.00,15.00,0.00,45,45,0,1
+146,Bauli Moonfils Strawberry,15.00,15.00,0.00,45,45,5,0
+147,Bauli Moonfils Veg - Strawberry,15.00,15.00,0.00,45,47,5,0
+148,Beans Broad,42.00,35.00,16.00,250,250,3,0
+149,Beans Cluster,30.00,25.00,16.00,250,250,3,0
+150,Beans French,33.00,28.00,15.00,250,250,3,0
+151,Beetroot,11.00,9.00,18.00,250,250,0,1
+152,Beetroot,16.00,13.00,18.00,500,500,3,0
+153,"Bell Peppers Red & Yellow ",118.00,99.00,16.00,116,2,3,0
+154,Betty Crocker Chocolate Fudge Cake Mix,295.00,295.00,0.00,475,475,6,0
+155,Betty Crocker Complete Pancake Mix Original,110.00,105.00,4.00,250,500,6,0
+156,Betty Crocker French Vanilla Cake Mix,310.00,276.00,10.00,520,520,6,0
+157,Betty Crocker Mug Treats - Chocolate Mix - Pack of 4,200.00,178.00,11.00,264,264,6,0
+158,"Bio Nutrients Pure Diet Tofu Gold ",60.00,57.00,5.00,200,200,5,0
+159,Biryani /Pulav Mix,58.00,49.00,15.00,250,250,3,0
+160,Bitter Gourd,18.00,15.00,16.00,250,250,3,0
+161,Bombay Shaving Company Charcoal Face Wash,249.00,249.00,0.00,100,100,4,0
+162,Bombay Shaving Company Defender Razor,345.00,345.00,0.00,58,1,6,0
+163,Bombay Shaving Company Sensitive Cartridges,375.00,375.00,0.00,116,2,2,0
+164,Borges Canola Oil Pet Bottle,399.00,399.00,0.00,1000,1,6,0
+165,"Borges Durum Wheat Fusilli Pasta ",250.00,250.00,0.00,500,500,3,0
+166,Borges Durum Wheat Pasta Superior Quality,250.00,149.00,40.00,500,500,6,0
+167,"Borges Extra Light Olive Oil Bottle ",2600.00,1399.00,46.00,2000,2,6,0
+168,Borges Extra Virgin Olive Oil,400.00,299.00,25.00,250,250,1,0
+169,"Borges Farfalle Durum Wheat Pasta ",250.00,250.00,0.00,500,500,5,0
+170,"Bottle Gourd ",26.00,22.00,15.00,58,1,3,0
+171,Brinjal Bharta,19.00,16.00,15.00,58,1,3,0
+172,Brinjal Small,18.00,15.00,16.00,250,250,3,0
+173,Britannia 100% Whole Wheat Bread,45.00,45.00,0.00,450,450,4,0
+174,Britannia 50-50 Maska Chaska Biscuit,10.00,10.00,0.00,46,45,0,1
+175,Britannia 50-50 Maska Chaska Biscuit,75.00,67.50,10.00,300,300,6,0
+176,Britannia 50-50 Maska Chaska Biscuits,32.00,31.00,3.00,120,120,6,0
+177,Britannia Atta Kulcha,30.00,30.00,0.00,250,250,0,1
+178,Britannia Bourbon Biscuit Buy 4 Get 1 Free,80.00,72.00,10.00,500,500,2,0
+179,Britannia Bourbon Chocolate Cream Biscuits,35.00,34.00,2.00,150,150,0,1
+180,"Britannia Brown Bread ",42.00,42.00,0.00,400,400,4,0
+181,Britannia Burger Bun with Sesame Seed,15.00,15.00,0.00,100,100,4,0
+182,Britannia Burger Bun with Sesame Seed,30.00,30.00,0.00,200,200,0,1
+183,Britannia Cheese Garlic Bread,35.00,35.00,0.00,300,300,0,1
+184,"Britannia Classic Little Hearts ",25.00,25.00,0.00,75,75,0,1
+185,Britannia Fruit Bun,17.00,17.00,0.00,100,100,3,0
+186,Britannia Good Day Butter Cookies,80.00,72.00,10.00,600,600,6,0
+187,Britannia Good Day Cashew Cookies,10.00,10.00,0.00,60,58,6,0
+188,Britannia Good Day Cashew Cookies,20.00,20.00,0.00,100,100,0,1
+189,Britannia Good Day Cashew Cookies,230.00,172.00,25.00,1000,1,0,1
+190,Britannia Good Day Cashew Cookies Pack Of 6,120.00,108.00,10.00,120,120,6,0
+191,Britannia Good Day Cashew Cookies Packet,40.00,38.00,5.00,200,200,0,1
+192,Britannia Good Day Cashew Cookies Packet,120.00,105.60,12.00,600,600,6,0
+193,Britannia Good Day Choco Chip Cookies,30.00,29.00,3.00,100,100,6,0
+194,Britannia Good Day Chunky Cookies,50.00,42.50,15.00,120,120,6,0
+195,Britannia Good Day Nut Cookies,30.00,30.00,0.00,120,120,6,0
+196,Britannia Good Day Pista Badam,20.00,20.00,0.00,100,100,6,0
+197,Britannia Good Day Pista Badam,45.00,44.00,2.00,200,200,1,0
+198,Britannia Goodday Chocochip Cookies,120.00,99.00,17.00,400,400,5,0
+199,Britannia Healthy Slice Sandwich Bread,40.00,40.00,0.00,450,450,4,0
+200,Britannia Marie Gold (Buy 4 Get 1 Free),80.00,80.00,0.00,600,600,0,1
+201,Britannia Marie Gold Biscuit,28.00,28.00,0.00,200,200,0,1
+202,Britannia Marie Gold Biscuits Packet,30.00,30.00,0.00,250,250,0,1
+203,Britannia Milk Bikis Biscuits Packet,20.00,20.00,0.00,200,200,3,0
+204,Britannia Milk Bikis Cream Biscuit,45.00,45.00,0.00,200,200,0,1
+205,Britannia Milk Bikis Cream Biscuit,70.00,70.00,0.00,500,500,0,1
+206,Britannia Milk Bikis Milky Sandwich,25.00,25.00,0.00,120,120,0,1
+207,"Britannia Multigrain Bread ",55.00,55.00,0.00,400,400,4,0
+208,Britannia Nice Time Biscuit,25.00,25.00,0.00,150,150,0,1
+209,Britannia Nutri Choice Cracker Sugar Free Biscuit,35.00,35.00,0.00,300,300,0,1
+210,Britannia Nutri Choice Digestive Biscuit,45.00,45.00,0.00,200,150,1,0
+211,Britannia Nutri Choice Digestive Biscuits Packet,25.00,25.00,0.00,100,100,0,1
+212,Britannia Nutri Choice Oats Choco Almond Biscuit,25.00,22.50,10.00,100,75,0,1
+213,Britannia Nutri Choice Oats Milk Almond Biscuit,25.00,22.50,10.00,75,75,6,0
+214,Britannia Nutri Choice Ragi Cookies,70.00,63.00,10.00,150,150,6,0
+215,Britannia Nutrichoice 5 Grain Digestive Biscuits,75.00,75.00,0.00,200,200,0,1
+216,Britannia Pav,22.00,22.00,0.00,250,250,4,0
+217,Britannia Pure Magic - Chocolush,35.00,34.00,2.00,100,100,6,0
+218,Britannia Pure Magic Choco Lush Cookies,120.00,96.00,20.00,300,300,4,0
+219,Britannia Pure Magic Vanilla Creme Biscuit,35.00,29.00,17.00,100,100,4,0
+220,Britannia Roll Yo! Choco Swiss Roll (With Egg),10.00,10.00,0.00,28,28,0,1
+221,Britannia Roll Yo! Strawberry Swiss Roll,10.00,10.00,0.00,28,28,0,1
+222,Britannia Sandwich White Bread,33.00,33.00,0.00,350,350,4,0
+223,Britannia Tiger Krunch Biscuits,120.00,120.00,0.00,400,400,4,0
+224,Britannia Toastea (Premium Bake Rusk),65.00,65.00,0.00,400,400,6,0
+225,Britannia Toastea Premium Bake Rusk,35.00,35.00,0.00,182,182,3,0
+226,Britannia Toastea Premium Bake Rusk,50.00,47.00,6.00,300,300,0,1
+227,Britannia Toastea Premium Bake Rusk,110.00,94.00,14.00,700,700,1,0
+228,Britannia Treart Creme Wafers Chocolate,45.00,40.00,11.00,60,1,6,0
+229,Britannia Treat Burst Choco Creme Fills,30.00,30.00,0.00,120,120,3,0
+230,Britannia Treat Creme Wafers - Orange,45.00,40.00,11.00,60,60,6,0
+231,Britannia Treat Creme Wafers - Vanilla,45.00,40.00,11.00,60,1,6,0
+232,Britannia Treat Croissant Vanilla Creme Roll,20.00,18.00,10.00,47,47,2,0
+233,Britannia Treat Croissant Vanilla Creme Roll,20.00,20.00,0.00,47,47,6,0
+234,"Britannia Treat Jimjam Cream Biscuits ",25.00,25.00,0.00,100,100,0,1
+235,Britannia Treat Jimjam Family Pack (Buy 4 Get 1 Free),100.00,100.00,0.00,500,500,6,0
+236,Britannia Vita Marie Gold Biscuit,45.00,45.00,0.00,300,300,0,1
+237,Britannnia 50-50 Sweet & Salty Biscuit,25.00,25.00,0.00,200,200,4,0
+238,Broccoli,36.00,30.00,16.00,500,500,3,0
+239,"Cabbage ",15.00,13.00,13.00,58,1,3,0
+240,Cadbury Chocobakes Choc Filled Cookies,60.00,60.00,0.00,150,150,6,0
+241,"Cadbury Chocobakes Chocolate Filled Cookies ",30.00,30.00,0.00,75,75,5,0
+242,Cadbury Cocoa Powder,223.00,211.00,5.00,150,150,6,0
+243,Cadbury Hot Chocolate,175.00,166.00,5.00,200,200,6,0
+244,Cadbury Oreo Chocolatey Sandwich Biscuits Family Pack,80.00,80.00,0.00,300,300,0,1
+245,"Cadbury Oreo Creme Biscuit - Vanilla, Original 120 g",30.00,29.00,3.00,120,120,0,1
+246,Cadbury Oreo Dipped Biscuit,70.00,63.00,10.00,150,150,1,0
+247,Cadbury Oreo Strawberry Bicuits,30.00,29.00,3.00,120,120,0,1
+248,Cantina Beans Mexican Beans,250.00,213.00,14.00,410,410,6,0
+249,Cantina Tabasco Green Sauce,140.00,119.00,15.00,60,60,6,0
+250,Cantina Tabasco Red Sauce,140.00,119.00,15.00,60,60,6,0
+251,Cantina Tortilla Dip Sauce Sour Creamy Tex Mex,225.00,191.00,15.00,190,190,5,0
+252,Capsicum,26.00,21.00,19.00,500,500,3,0
+253,"Capsicum Green ",23.00,19.00,17.00,250,250,3,0
+254,Carrot,13.00,11.00,15.00,250,200,0,1
+255,Carrot,19.00,15.00,21.00,500,500,3,0
+256,Catch Black Pepper Sprinkler,100.00,100.00,0.00,50,50,1,0
+257,Cauliflower,26.00,22.00,15.00,58,1,3,0
+258,Ceres Foods Fish Mustard Instant Liquid Masala,220.00,110.00,50.00,200,200,6,0
+259,Ceres Foods Laal Maas Instant Liquid Masala,220.00,110.00,50.00,200,200,5,0
+260,Ceres Foods Nalli Nihari Instant Liquid Masala,220.00,110.00,50.00,200,200,6,0
+261,Chakaachak Deluxe Dustpan Grey,68.00,66.00,2.00,58,1,3,0
+262,Chakaachak Dust Proof Broom,180.00,175.00,2.00,58,1,6,0
+263,Chakaachak Dustpan Grey,70.00,68.00,2.00,58,1,5,0
+264,"Chakaachak Eazo Grass Broom New ",105.00,102.00,2.00,58,1,0,1
+265,Chakaachak Floor Cleaning Pocha,50.00,49.00,2.00,58,1,6,0
+266,Chakaachak Floor Pocha Large,50.00,50.00,0.00,58,1,1,0
+267,Chakaachak Mega Star Toilet Brush,110.00,107.00,2.00,58,1,4,0
+268,Chakaachak Mini Cloth Brush,40.00,39.00,2.00,58,1,1,0
+269,Chakaachak Power Scrub (Pack of 2),42.00,41.00,2.00,116,2,6,0
+270,Chakaachak Sponge Scrubber (Pack of 2),45.00,44.00,2.00,116,2,6,0
+271,Chakaachak Super Scrub Pad (Pack of 3),35.00,34.00,2.00,174,3,2,0
+272,Chakaachak Super Sponge Wipes (Pack of 3),140.00,140.00,0.00,174,3,6,0
+273,Chakaachak Super Steel Scrubber,12.00,11.00,8.00,58,1,0,1
+274,Chakaachak Super Strong Scrub,29.00,28.00,3.00,58,1,5,0
+275,Chef's Basket Durum Wheat Elbow Pasta,160.00,80.00,50.00,500,500,6,0
+276,Chef's Basket Durum Wheat Fusilli Pasta,160.00,80.00,50.00,500,500,6,0
+277,Chef's Basket Durum Wheat Penne Pasta,160.00,80.00,50.00,500,500,0,1
+278,Cherry Blossom Liquid Wax Polish,98.00,93.00,5.00,75,75,6,0
+279,Cherry Blossom Liquid Wax Polish (Dark Tan),98.00,93.00,5.00,75,75,6,0
+280,Cherry Blossom Wax Shoe Polish Black,68.00,64.00,5.00,40,40,6,0
+281,Cherry Blossom Wax Shoe Polish Dark Tan,68.00,64.00,5.00,40,40,6,0
+282,Chik Hairfall Prevent Egg Shampoo,178.00,178.00,0.00,340,340,6,0
+283,Chilli Bhaji,30.00,25.00,16.00,250,250,3,0
+284,"Chilli Green ",19.00,16.00,15.00,100,100,3,0
+285,"ChingÆs Secret Chowmein Hakka Noodles Masala ",44.00,44.00,0.00,60,60,2,0
+286,Ching's Chicken Chilli Masala,10.00,10.00,0.00,20,20,6,0
+287,Ching's Chow Mein Hakka Noodles Masala,10.00,10.00,0.00,20,20,0,1
+288,Ching's Instant Hot and Sour Soup,55.00,55.00,0.00,55,55,5,0
+289,Chings Instant Soup - Hot & Sour,10.00,10.00,0.00,15,15,1,0
+290,Chings Instant Soup - Sweet Corn Veg,10.00,10.00,0.00,15,15,2,0
+291,Ching's Manchurian Instant Noodles,15.00,15.00,0.00,60,60,5,0
+292,Ching's Paneer Chilli Masala,44.00,44.00,0.00,60,60,4,0
+293,Ching's Red Chilli Sauce,55.00,55.00,0.00,200,200,6,0
+294,Ching's Schezwan Fried Rice(Miracle Masala),44.00,44.00,0.00,60,60,5,0
+295,Ching's Schezwan Masala Instant Noodles,60.00,60.00,0.00,240,240,1,0
+296,Ching's Secret  Noodles - Pad Thai Lemongras,200.00,200.00,0.00,130,130,5,0
+297,Ching's Secret  Pad Thai Noodles Green Curry,200.00,200.00,0.00,130,130,6,0
+298,Ching's Secret Asian Hot Instant Soup,15.00,15.00,0.00,15,15,3,0
+299,Ching's Secret Chicken 65 Masala - Chicken,10.00,10.00,0.00,20,20,5,0
+300,Ching's Secret Chilli Vinegar,50.00,50.00,0.00,170,170,4,0
+301,Ching's Secret Chowmein Hakka Noodles Masala,60.00,54.00,10.00,100,100,2,0
+302,Ching's Secret Green Chilli Sauce,85.00,81.00,4.00,680,680,1,0
+303,Ching's Secret Green Chilli Sauce,105.00,105.00,0.00,425,425,6,0
+304,Chings Secret Hot Garlic Instant Noodles,91.00,91.00,0.00,60,60,6,0
+305,Ching's Secret Hot Garlic Instant Noodles,114.00,114.00,0.00,480,480,6,0
+306,Ching's Secret Instant Hot Garlic Noodles,15.00,15.00,0.00,60,60,3,0
+307,"Ching's Secret Instant Noodles, Hot Garlic",60.00,60.00,0.00,240,240,4,0
+308,Ching's Secret Instant Schezwan Noodles,15.00,15.00,0.00,60,60,6,0
+309,Ching's Secret Just Soak - Veg Hakka Noodles,30.00,30.00,0.00,150,150,5,0
+310,Ching's Secret Just Soak - Veg Hakka Noodles,115.00,115.00,0.00,600,600,6,0
+311,Ching's Secret Just Soak - Whole Wheat Veg Hakka Noodle,32.00,32.00,0.00,150,150,3,0
+312,Ching's Secret Just Soak - Whole Wheat Veg Hakka Noodles,123.00,123.00,0.00,600,600,6,0
+313,Ching's Secret Lemon Coriander Instant Soup,15.00,15.00,0.00,15,15,5,0
+314,Ching's Secret Manchow Instant Soup,10.00,10.00,0.00,15,15,1,0
+315,Ching's Secret Manchow Noodles Instant Soup,15.00,15.00,0.00,20,20,6,0
+316,Ching's Secret Manchow Soup,55.00,55.00,0.00,55,55,3,0
+317,Chings Secret Manchurian Instant Noodle,60.00,60.00,0.00,240,240,6,0
+318,Ching's Secret Manchurian Instant Noodle,114.00,114.00,0.00,480,480,6,0
+319,Ching's Secret Manchurian Noodles,91.00,91.00,0.00,360,360,5,0
+320,Ching's Secret Mix Veg Instant Soup,10.00,10.00,0.00,15,15,3,0
+321,Ching's Secret Noodles - Pad Thai Original,200.00,200.00,0.00,130,130,6,0
+322,Ching's Secret Pad Thai Noodles - Extra Hot Thai Chilli,200.00,200.00,0.00,130,130,6,0
+323,Ching's Secret Paneer Chilli Masala,10.00,10.00,0.00,20,20,2,0
+324,Ching's Secret Red Chilli Sauce,105.00,105.00,0.00,440,440,4,0
+325,"Ching's Secret Sauce, Green Chilli",55.00,55.00,0.00,190,190,5,0
+326,Ching's Secret Schezwan Fried Rice Masala,15.00,15.00,0.00,20,20,6,0
+327,Ching's Secret Schezwan Instant Noodle,114.00,114.00,0.00,480,480,6,0
+328,Ching's Secret Singapore Curry Instant Noodles,15.00,15.00,0.00,60,60,3,0
+329,Ching's Secret Sweet Corn Soup,55.00,55.00,0.00,55,55,6,0
+330,Ching's Secret Tomato Instant Soup,10.00,10.00,0.00,16,15,1,0
+331,Ching's Secret Tomato Oats Instant Soup,15.00,15.00,0.00,20,20,3,0
+332,Ching's Secret Tomato Soup,55.00,55.00,0.00,55,55,6,0
+333,Ching's Secret Veg Hakka Noodles,107.00,107.00,0.00,600,600,0,1
+334,Ching's Secret Veg Manchurian Masala,44.00,44.00,0.00,60,60,6,0
+335,Ching's Singapore Curry Instant Noodles,60.00,60.00,0.00,240,240,4,0
+336,Ching's Veg Manchurian Masala,10.00,10.00,0.00,20,20,2,0
+337,Clean & Clear Foaming Face Wash,140.00,126.00,10.00,100,100,4,0
+338,Clean & Clear Foaming Face Wash,180.00,162.00,10.00,150,150,6,0
+339,Clean & Clear Morning Energy Aqua Splash Face Wash,145.00,131.00,9.00,100,100,5,0
+340,Clean & Clear Morning Energy Berry Face Wash,155.00,145.00,6.00,100,100,6,0
+341,Clean & Clear Morning Energy Lemon Face Wash,145.00,131.00,9.00,100,100,0,1
+342,Clean & Clear Pimple Clearing Face Wash,130.00,117.00,10.00,80,80,2,0
+343,"Clinic Plus Strength & Shine Shampoo With Egg Protein ",105.00,105.00,0.00,175,175,2,0
+344,Clinic Plus Strong & Long Health Shampoo,499.00,449.00,10.00,650,650,3,0
+345,Closeup Everfresh+ Anti-Germ Gel Toothpaste Red Hot,50.00,49.00,2.00,80,80,1,0
+346,Closeup Everfresh+ Anti-Germ Gel Toothpaste Red Hot,90.00,81.00,10.00,150,150,0,1
+347,Closeup Everfresh+ Anti-Germ Gel Toothpaste Red Hot,160.00,144.00,10.00,300,300,4,0
+348,Clove Sensitive Toothpaste with Anti-Sensitivity & Fluoride Formulation,160.00,104.00,35.00,80,80,3,0
+349,Coccinia,32.00,27.00,15.00,250,250,3,0
+350,Coconut Big,36.00,30.00,16.00,58,1,3,0
+351,Colgate Gentle Sensitive+ Toothbrush Pack Of 4,120.00,108.00,10.00,232,4,4,0
+352,Colgate Herbal Toothpaste,114.00,93.00,18.00,200,200,2,0
+353,Colgate Kids 0-2 Extra Soft Tooth Brush,30.00,25.00,16.00,58,1,6,0
+354,Colgate Kids 2+ Years Extra Soft Toothbrush,20.00,20.00,0.00,58,1,3,0
+355,"Colgate Kids Toothpaste - 6+ Years, Strawberry Flavour",93.00,88.00,5.00,80,80,6,0
+356,Colgate Max Fresh Cooling Crystals Toothpaste,101.00,95.00,5.00,150,150,2,0
+357,"Colgate Max Fresh Peppermint Toothpaste ",182.00,154.00,15.00,300,300,6,0
+358,Colgate Max Fresh Plax Mouthwash - Fresh Mint,150.00,120.00,20.00,250,250,5,0
+359,Colgate Plax Peppermint Mouthwash,150.00,120.00,20.00,250,250,5,0
+360,Colgate Sensitive Everyday Protection Anticavity Toothpaste,75.00,75.00,0.00,40,40,6,0
+361,"Colgate Sensitive Plus Anticavity Toothpaste ",140.00,126.00,10.00,70,70,6,0
+362,Colgate Sensitive Plus Enamel Toothpaste Tube,140.00,140.00,0.00,160,160,6,0
+363,Colgate Sensitive Soft Bristles Toothbrush,50.00,50.00,0.00,58,1,6,0
+364,Colgate Slim Soft Charcoal Toothbrush,150.00,123.00,18.00,232,4,4,0
+365,Colgate Toothpaste For Kids Motu Oatlu,93.00,93.00,0.00,80,80,6,0
+366,Colgate Total 12 Whole Mouth Protection Toothpaste,120.00,108.00,10.00,120,120,6,0
+367,Colgate Total Charcoal Anticavity Toothpaste,110.00,99.00,10.00,120,120,3,0
+368,Colgate Visible White Toothpaste,115.00,103.00,10.00,100,100,6,0
+369,Colgate Zig Zag Charcoal Medium Toothbrush 4 Pcs,99.00,99.00,0.00,232,4,6,0
+370,Colgate Zig Zag Toothbrush,120.00,120.00,0.00,348,6,3,0
+371,Colgate Zigzag Charcoal Soft Bristle Toothbrush - 4 Pcs,99.00,99.00,0.00,232,4,6,0
+372,Colin Glass and Surface Cleaner Liquid Spray Regular,96.00,89.00,7.00,500,500,6,0
+373,ColináGlass and Surface Cleaner Liquid Spray Regular,62.00,58.00,6.00,250,250,5,0
+374,"Colocasia ",29.00,24.00,17.00,500,500,6,0
+375,"Comfort After Wash Fabric Conditioner Lily Fresh ",235.00,212.00,9.00,860,860,0,1
+376,Comfy Baby Pants XL 12-17 kg,429.00,364.00,15.00,24,24,1,0
+377,Coriander Leaves,20.00,17.00,15.00,100,100,3,0
+378,Cornitos Cornitos Taco Shells - 4 Inches,110.00,88.00,20.00,80,80,6,0
+379,Cornitos Cornitos Taco Shells - 6 Inches,160.00,128.00,20.00,180,180,4,0
+380,"Cornitos Peanut - Premium Salted ",120.00,108.00,10.00,150,150,6,0
+381,Curry Leaves,13.00,11.00,15.00,50,50,3,0
+382,Daawat Rozana Gold Basmati Rice,90.00,89.00,1.00,1000,1,0,1
+383,Daawat Rozana Super Basmati Rice,79.00,79.00,0.00,1000,1,0,1
+384,Daawat Super Basmati Rice,185.00,169.00,8.00,1000,1,0,1
+385,Dabur - Chyawanprash,99.00,99.00,0.00,250,25,1,0
+386,Dabur 100% Pure Honey,330.00,297.00,10.00,400,400,1,0
+387,Dabur 100% Pure Honey - Worlds No.1,430.00,387.00,10.00,1000,1,6,0
+388,Dabur Amla Hair Oil,88.00,88.00,0.00,180,180,2,0
+389,Dabur Amla Juice,235.00,199.00,15.00,1000,1,6,0
+390,Dabur Ayurvedic Tulsi Drops (Immunity Booster),195.00,182.00,6.00,30,30,6,0
+391,Dabur Chyawanprakash - Sugar Free,415.00,385.00,7.00,900,900,6,0
+392,Dabur Chyawanprakash Sugar Free,235.00,223.00,5.00,500,500,6,0
+393,Dabur Chyawanprash,349.00,338.00,3.00,950,1,6,0
+394,Dabur Chyawanprash Immunity Booster,190.00,177.00,6.00,500,500,6,0
+395,Dabur Ginger Garlic Paste,25.00,23.00,8.00,100,100,3,0
+396,Dabur Ginger Garlic Paste,50.00,47.00,6.00,200,200,0,1
+397,Dabur Gulabari Premium Rose Water,48.00,47.00,2.00,120,120,0,1
+398,Dabur Gulabari Rose Glow Face Cleanse,75.00,71.00,5.00,100,100,4,0
+399,Dabur Gulabari Rose Water Daily Glow,80.00,75.00,6.00,250,250,2,0
+400,Dabur Hajmola Imli Digestive Tablets,45.00,42.00,6.00,120,120,6,0
+401,Dabur Hajmola Maha Candy - Aam+Imli,130.00,123.00,5.00,130,130,1,0
+402,Dabur Hajmola Pudina - Digestive Tablets,45.00,42.00,6.00,120,120,6,0
+403,Dabur Hommade - Garlic Paste,50.00,47.00,6.00,200,200,6,0
+404,Dabur Hommade - Ginger Garlic Past Tub,110.00,104.00,5.00,400,400,6,0
+405,Dabur Hommade - Ginger Paste,50.00,47.00,6.00,200,200,6,0
+406,Dabur Hommade - Imli Sauce Saunth,20.00,18.00,10.00,100,100,0,1
+407,Dabur Hommade - Kalonji Tamatar Ki Chutney,65.00,61.00,6.00,200,200,6,0
+408,Dabur Hommade - Rajasthan Ki Garlic Chutne,65.00,61.00,6.00,200,200,6,0
+409,Dabur Hommade Tamarind Paste,48.00,45.00,6.00,200,200,6,0
+410,"Dabur Honey ",220.00,204.00,7.00,500,500,3,0
+411,Dabur Honey - World's No.1,120.00,120.00,0.00,250,250,6,0
+412,Dabur Honey Squeezy,185.00,167.00,9.00,225,225,6,0
+413,Dabur Honitus Herbal Cough Remedy Ayurvedic Syrup,105.00,89.00,15.00,100,100,0,1
+414,Dabur Keora water - Authentic flavour for Biryani's and Desserts,62.00,58.00,6.00,250,250,6,0
+415,Dabur Meswak Toothpaste,58.00,55.00,5.00,100,100,6,0
+416,Dabur Meswak Toothpaste,100.00,100.00,0.00,200,200,1,0
+417,Dabur Nature Care Isabgol - Double Action,140.00,133.00,5.00,100,100,6,0
+418,Dabur Odomos Naturals Mosquito Repellant Gel,75.00,69.00,8.00,80,80,4,0
+419,Dabur Regular Hajmola,45.00,42.00,6.00,120,120,6,0
+420,Danish Butter Cookies,350.00,350.00,0.00,400,400,1,0
+421,Del Monte Black Sliced Olives,250.00,250.00,0.00,450,450,1,0
+422,Del Monte Eggless Mayo,135.00,126.00,6.00,500,500,0,1
+423,Del Monte Green Chili Sauce,55.00,55.00,0.00,190,190,3,0
+424,"Del Monte Natural Vinegar ",55.00,53.00,3.00,180,180,0,1
+425,Del Monte Original Blend Tomato Ketchup Pouch,120.00,111.00,7.00,950,950,0,1
+426,Del Monte Pitted Green Olives,250.00,250.00,0.00,450,450,0,1
+427,Del Monte Pizza & Pasta Sauce Spout Pack,99.00,99.00,0.00,400,400,3,0
+428,Del Monte Red Chili Sauce,55.00,55.00,0.00,190,190,5,0
+429,Del Monte Schezwan Sauce,55.00,55.00,0.00,190,190,0,1
+430,"Delight Nuts Almond Natural ",349.00,279.00,20.00,200,200,6,0
+431,"Delight Nuts Berries Mix ",399.00,319.00,20.00,200,200,6,0
+432,Delight Nuts Cashew Roasted & Salted,425.00,340.00,20.00,200,200,6,0
+433,"Delight Nuts Cranberries Sliced ",299.00,239.00,20.00,200,200,6,0
+434,"Delight Nuts Dried Blueberries ",540.00,432.00,20.00,150,150,6,0
+435,"Delight Nuts Dried Cranberries ",340.00,272.00,20.00,200,200,6,0
+436,Delight Nuts Pista Roasted & Salted,425.00,340.00,20.00,200,200,6,0
+437,"Delight Nuts Trail Mix ",399.00,299.00,25.00,200,200,6,0
+438,Dettol Antiseptic Disinfectant Liquid,66.00,66.00,0.00,125,125,6,0
+439,Dettol Antiseptic Liquid,30.00,30.00,0.00,60,60,0,1
+440,Dettol Antiseptic Liquid,33.00,33.00,0.00,60,60,4,0
+441,Dettol Antiseptic Liquid + Disinfectant Spray - Original,159.00,143.00,10.00,225,225,6,0
+442,Dettol Clinical Strength Hand Sanitizer Liquid,250.00,225.00,10.00,500,500,6,0
+443,Dettol Effective Protection Antiseptic Liquid,116.00,116.00,0.00,250,250,0,1
+444,Dettol Hand Sanitizer,100.00,95.00,5.00,200,200,6,0
+445,Dettol Intense Cool Soap (B4G1),260.00,247.00,5.00,625,625,6,0
+446,Dettol Lather Shaving Cream,75.00,71.00,5.00,78,78,6,0
+447,Dettol Liquid Handwash With Free Liquid,99.00,99.00,0.00,200,200,6,0
+448,Dettol Original Germ Protection Alcohol Based Hand Sanitizer,25.00,25.00,0.00,50,50,6,0
+449,Dettol Original Germ Protection Bathing Soap Bar,166.00,157.00,5.00,375,375,4,0
+450,Dettol Original Liquid Handwash,89.00,85.00,4.00,200,200,6,0
+451,Dettol Original Liquid Handwash Refill,109.00,105.00,3.00,750,750,0,1
+452,Dettol Original Soap (B4G1),260.00,247.00,5.00,625,625,6,0
+453,Dettol SKincare Handwash Value Refill,109.00,105.00,3.00,750,750,6,0
+454,Dettol Skincare Liquid Hand Wash,79.00,79.00,0.00,200,200,6,0
+455,Dhara Filtered Groundnut Oil (Jar),1050.00,1035.00,1.00,5000,5,6,0
+456,Dhara Filtered Groundnut Oil (Jar),1050.00,1050.00,0.00,5000,5,2,0
+457,Dhara Groundnut Oil (Pouch),230.00,203.00,11.00,1000,1,6,0
+458,Dhara Health Refined Sun Flower Oil Jar,1200.00,984.00,18.00,5000,5,6,0
+459,Dhara Kachi Ghani Mustard Oil Jar,1250.00,1143.00,8.00,5000,5,6,0
+460,Dhara Life Refined Ricebran Oil (Pouch),205.00,190.00,7.00,1000,1,6,0
+461,Dhara Nourish Refined Sunflower Oil Pouch,210.00,199.00,5.00,1000,1,6,0
+462,D'lecta Cheddar Cheese,199.00,189.00,5.00,200,200,6,0
+463,Dlecta Cheese Block,145.00,145.00,0.00,200,200,6,0
+464,Dlecta Cheese Cubes 2,145.00,137.00,5.00,200,200,6,0
+465,D'lecta Cream Cheese,169.00,161.00,4.00,150,150,4,0
+466,D'lecta Dairy Cream,54.00,51.00,5.00,200,200,6,0
+467,Dlecta Natural Cheddar Slices,199.00,189.00,5.00,200,200,6,0
+468,D'lecta Natural Feta Cheese Block,100.00,95.00,5.00,100,100,4,0
+469,D'lecta Shredded Mozzarella Cheese,100.00,95.00,5.00,140,140,0,1
+470,Dlicia Whip Topping Bottle,235.00,171.00,27.00,1000,1,5,0
+471,Domex Disinfectant Floor Cleaner,180.00,170.00,5.00,1000,1,6,0
+472,Dove Cream Beauty Bathing Bar,235.00,212.00,9.00,125,125,6,0
+473,Dove Daily Shine Conditioner,90.00,81.00,10.00,80,80,1,0
+474,Dove Daily Shine Conditioner,190.00,190.00,0.00,175,180,6,0
+475,Dove Daily Shine Shampoo,240.00,240.00,0.00,340,340,4,0
+476,Dove Daily Shine Shampoo,645.00,612.00,5.00,650,650,3,0
+477,Dove Dandruff Care Shampoo,158.00,147.00,6.00,180,180,5,0
+478,Dove Dryness Care Conditioner Frizzy & Dry Hair,90.00,84.00,6.00,80,80,4,0
+479,Dove Dryness Care Shampoo,268.00,252.00,5.00,340,340,1,0
+480,Dove Hair Fall Rescue Conditioner,190.00,190.00,0.00,175,175,4,0
+481,Dove Hair Fall Rescue Shampoo,137.00,123.00,10.00,180,180,4,0
+482,Dove Hair Fall Rescue Shampoo,150.00,141.00,6.00,180,180,5,0
+483,Dove Hair Fall Rescue Shampoo,280.00,236.00,15.00,340,340,6,0
+484,Dove Intense Repair Conditioner,190.00,162.00,14.00,175,80,6,0
+485,Dove Pink Rosa Beauty Bathing Bar,245.00,221.00,9.00,100,100,6,0
+486,Dove Pink Rosa Beauty Bathinhg Bar,60.00,60.00,0.00,100,100,6,0
+487,Dr Oetker Cucumber & Carrot Sandwich Spread Veg,79.00,79.00,0.00,250,250,0,1
+488,Dragon Fruit Imported,70.00,59.00,15.00,58,1,3,0
+489,Dukes Nibbles - Ranch Crackers,50.00,50.00,0.00,150,150,6,0
+490,Dukes Sour & Cream Onion Nibbles Baked,55.00,41.00,25.00,150,150,3,0
+491,"Dukes Waffy Chocolate Wafer Rolls ",150.00,75.00,50.00,250,250,0,1
+492,Dukes Waffy Chocolate Wafers,45.00,22.00,51.00,60,75,4,0
+493,Dukes Waffy Orange Wafers,45.00,22.00,51.00,60,75,5,0
+494,Dukes Waffy Strawberry Roll,150.00,75.00,50.00,250,250,3,0
+495,Dukes Waffy Strawberry Wafers,45.00,22.00,51.00,60,75,2,0
+496,Durex Air Ultra Thin Condom,245.00,220.00,10.00,580,10,6,0
+497,Durex Air Ultra Thin Condoms,82.00,82.00,0.00,174,3,6,0
+498,Durex Condoms Mutual Climax,120.00,120.00,0.00,174,3,6,0
+499,Durex Extra Dots Condoms,228.00,205.00,10.00,580,10,6,0
+500,Durex Extra Ribbed Condoms,245.00,220.00,10.00,580,10,2,0
+501,Durex Extra Thin Bubblegum Condom,150.00,135.00,10.00,580,10,6,0
+502,Durex Extra Thin Condoms,228.00,205.00,10.00,580,10,6,0
+503,Durex Extra Time Condoms,228.00,205.00,10.00,580,10,6,0
+504,Durex Mutual Climax Condoms,360.00,306.00,15.00,580,10,6,0
+505,Eastern Chicken Masala,70.00,65.00,7.00,100,100,3,0
+506,Eastern Cumin Powder,49.00,48.00,2.00,100,100,6,0
+507,Eastern Fish Masala,48.00,47.00,2.00,100,100,5,0
+508,Eastern Super Garam Masala,74.00,69.00,6.00,200,200,2,0
+509,Eastern Tamarind,63.00,63.00,0.00,200,200,6,0
+510,Engage Deo Frost,195.00,176.00,9.00,150,150,6,0
+511,"Engage Drizzle Deodorant For Women, Floral And Lavender, Skin Friendly",195.00,174.00,10.00,150,150,6,0
+512,"Engage M1 Perfume Spray for Men ",210.00,194.00,7.00,120,120,6,0
+513,Engage M2 Perfume Spray For Men,200.00,180.00,10.00,120,120,6,0
+514,Engage M3 Perfume Spray for Men,200.00,180.00,10.00,120,120,3,0
+515,Engage M4 Perfume Spray For Men,200.00,180.00,10.00,120,120,6,0
+516,Engage Man Rush Deodorant,195.00,176.00,9.00,150,150,6,0
+517,Engage Mate For Man Deo Spray,195.00,174.00,10.00,150,150,5,0
+518,Engage Rush Deodorant For Men,190.00,169.00,11.00,150,150,6,0
+519,"Engage Urge Deodorant For Men, Citrus And Woody, Skin Friendly",195.00,174.00,10.00,150,150,6,0
+520,Engage Woman Blush Body Deo Spray,195.00,174.00,10.00,150,150,5,0
+521,"Eno Cooling Sachets - Cool Mint, 6 Pieces Carton",54.00,48.00,11.00,5,5,0,1
+522,Eno Fruit Salt Lemon Flavour Energy Powder,130.00,117.00,10.00,100,100,6,0
+523,Eno Regular Fruit Salt Energy Powder,130.00,130.00,0.00,100,100,6,0
+524,Epicurea Sushi Rice,295.00,295.00,0.00,500,500,6,0
+525,Epicurea Thai Jasmine Rice,295.00,295.00,0.00,500,500,4,0
+526,Epigamia Almond Milk Unsweetened Dairy Free,300.00,199.00,33.00,1000,1,4,0
+527,Epigamia Fruit Yogurt Alphonso Mango,40.00,20.00,50.00,75,75,6,0
+528,Epigamia Fruit Yogurt Strawberry,40.00,20.00,50.00,75,75,0,1
+529,Epigamia Fruit Yogurt Vanilla,40.00,20.00,50.00,75,75,6,0
+530,Epigamia Greek Yogurt - Natural,200.00,200.00,0.00,400,400,1,0
+531,Epigamia Misti Doi,30.00,30.00,0.00,85,85,6,0
+532,Epigamia Natural Greek Yogurt,45.00,45.00,0.00,90,90,6,0
+533,Eveready 1012 Carbon Zinc AAA Battery,150.00,143.00,4.00,580,10,2,0
+534,"Eveready AA pack of 10 ",150.00,143.00,4.00,580,10,6,0
+535,Eveready Base B22 9-Watt LED Bulb,150.00,150.00,0.00,58,1,2,0
+536,Eveready Ultima Alkaline AA Cell Battery-6 Pc Pack,210.00,189.00,10.00,348,6,6,0
+537,Eveready Ultima Alkaline Battery AAA,68.00,68.00,0.00,116,2,6,0
+538,Everest Amchur Powder,42.00,41.00,2.00,50,50,0,1
+539,Everest Black Pepper Powder,135.00,115.00,14.00,100,100,6,0
+540,Everest Chaat Masala,35.00,34.00,2.00,50,50,1,0
+541,Everest Chat Masala,65.00,59.00,9.00,100,100,0,1
+542,Everest Chicken Masala,39.00,38.00,2.00,50,50,1,0
+543,Everest Chicken Masala,74.00,72.00,2.00,100,100,6,0
+544,Everest Chicken Masala,147.00,132.00,10.00,200,200,6,0
+545,Everest Chole Masala,33.00,32.00,3.00,50,50,1,0
+546,Everest Coriander Powder,32.00,31.00,3.00,100,100,0,1
+547,Everest Coriander Powder,70.00,63.00,10.00,200,200,0,1
+548,Everest Cumin Powder (Jeera),30.00,29.00,3.00,50,50,0,1
+549,Everest Dry Ginger Powder,75.00,68.00,9.00,100,100,4,0
+550,Everest Dry Mango Powder,80.00,80.00,0.00,100,100,5,0
+551,Everest Garam Masala,42.00,41.00,2.00,50,50,2,0
+552,Everest Garam Masala,78.00,72.00,7.00,100,100,5,0
+553,Everest Garam Masala,158.00,142.00,10.00,200,200,6,0
+554,Everest Hingraj Powder,90.00,81.00,10.00,50,50,2,0
+555,Everest Kashmiri Lal Chilli Powder,310.00,279.00,10.00,500,500,0,1
+556,Everest Kasuri Methi,25.00,25.00,0.00,25,25,6,0
+557,Everest Kesari Milk Masala,205.00,205.00,0.00,50,50,2,0
+558,Everest Kitchen King Masala,37.00,36.00,2.00,50,50,6,0
+559,Everest Kitchen King Masala,70.00,60.00,14.00,100,100,2,0
+560,Everest Kitchen King Masala,142.00,128.00,9.00,200,200,6,0
+561,Everest Meat Masala Powder,74.00,67.00,9.00,100,100,3,0
+562,Everest Pani Puri Masala,31.00,30.00,3.00,50,50,6,0
+563,Everest Pav Bhaji Masala,37.00,33.00,10.00,50,50,4,0
+564,Everest Pav Bhaji Masala,70.00,70.00,0.00,100,100,2,0
+565,Everest Powder - Egg Curry Masala,40.00,39.00,2.00,50,50,6,0
+566,Everest Powder - Tea Masala,98.00,89.00,9.00,100,100,5,0
+567,Everest Rajma Masala,33.00,32.00,3.00,50,50,5,0
+568,Everest Sabji Masala,30.00,29.00,3.00,50,50,6,0
+569,Everest Saffron Kesar,120.00,120.00,0.00,1,0,0,1
+570,Everest Sambhar Masala,34.00,33.00,2.00,50,50,0,1
+571,Everest Shahi Biryani Masala,70.00,60.00,14.00,50,50,6,0
+572,Everest Shahi Biryani Masala,245.00,245.00,0.00,200,200,6,0
+573,Everest Shahi Paneer Masala,42.00,40.00,4.00,50,50,5,0
+574,Everest Tandoori Chicken Masala,39.00,38.00,2.00,50,50,5,0
+575,Everest Tandoori Chicken Masala,74.00,67.00,9.00,100,100,3,0
+576,Everest Tea Masala,55.00,50.00,9.00,50,50,2,0
+577,Everest Tikhalal Chilli Powder,235.00,212.00,9.00,500,500,6,0
+578,Everest Tikhalal Hot & Red Chilly Powder,47.00,46.00,2.00,100,100,0,1
+579,Everest Turmeric Powder,67.00,60.00,10.00,200,200,0,1
+580,Fem Fairness Natural Gold Skin Bleach,85.00,79.00,7.00,64,64,4,0
+581,Fem Fairness Naturals Gold Skin Bleach,65.00,59.00,9.00,24,24,3,0
+582,Fem Fairness Naturals Hair Removal Cream Fair & Soft - Gold,65.00,58.00,10.00,40,40,4,0
+583,Fem Fairness Naturals Hair Removal Cream Fair & Soft - Rose,65.00,58.00,10.00,40,40,6,0
+584,Fem Fairness Naturals Saffron Skin Bleach,85.00,72.00,15.00,64,64,4,0
+585,Ferrero Nutella Hazelnut Spread,220.00,207.00,5.00,180,180,2,0
+586,Ferrero Nutella Hazeulnut Spread,380.00,357.00,6.00,350,350,5,0
+587,"Fevicol Mr.Original General Purpose White Glue ",50.00,49.00,2.00,105,100,6,0
+588,Fevistik Super Glue Stick,40.00,39.00,2.00,15,15,6,0
+589,Fiama Di Wills Lemongrass & Jojoba Gel Bar,176.00,158.00,10.00,375,375,6,0
+590,Fiama Di Wills Men's Refreshing Pulse Shower Gel,225.00,214.00,4.00,250,250,3,0
+591,Fiama Di Wills Shower Gel Patchouli & Macadamia,199.00,179.00,10.00,250,250,6,0
+592,Fiama Fresh Hand Wash,150.00,140.00,6.00,400,400,3,0
+593,Fiama Gel Bar Celebration Pack Buy 4 Get 1 Free,290.00,261.00,10.00,625,625,6,0
+594,Fiama Lemongrass and Jojoba Shower Gel,225.00,180.00,20.00,250,250,6,0
+595,Fiama Men's Refreshing Pulse Shower Gel,199.00,179.00,10.00,250,250,6,0
+596,Fiama Men's Refreshing Pulse Shower Gel,225.00,180.00,20.00,250,250,4,0
+597,Fiama Menthol & Magnolia Cooling Gel Bar Soap,160.00,141.00,11.00,375,375,6,0
+598,Fiama Peach & Avocado Gel Bar,176.00,158.00,10.00,375,375,3,0
+599,Fiama Scents Juniper & Geranium Body Wash,199.00,186.00,6.00,250,250,5,0
+600,"Figaro Pitted Black Olive ",179.00,179.00,0.00,450,450,6,0
+601,"Figaro Plain Green Olive ",179.00,179.00,0.00,450,450,6,0
+602,Figaro Pure Olive Oil,325.00,299.00,8.00,200,200,1,0
+603,"Figaro Sliced Black Olive ",179.00,179.00,0.00,450,450,6,0
+604,Fine Life Cotton Balls,60.00,60.00,0.00,50,50,0,1
+605,Fine Life Cotton Balls,110.00,99.00,10.00,100,100,6,0
+606,Flying Bird Butter Scotch Essence,50.00,49.00,2.00,20,20,6,0
+607,Flying Bird Food Essence - Kewra,50.00,50.00,0.00,20,20,6,0
+608,Flying Bird Pineapple Artifical Food Essence,50.00,49.00,2.00,20,20,6,0
+609,Flying Bird Premium Orange Artificial Food Essence,60.00,60.00,0.00,20,20,6,0
+610,Flying Bird Vanilla Essence,35.00,34.00,2.00,20,20,6,0
+611,Fogg Master - Royal Intense,250.00,250.00,0.00,120,120,5,0
+612,"Fogg Paradise Fragrant Body Spray For Women ",250.00,250.00,0.00,150,150,6,0
+613,Fogg Royal Fragrance Spray,230.00,230.00,0.00,150,120,4,0
+614,Fortune Besan Flour,120.00,120.00,0.00,1000,1,0,1
+615,Fortune Biriyani Special Basmati Rice,175.00,175.00,0.00,1000,1,5,0
+616,Fortune Kachi Ghani Mustard Oil Bottle,216.00,199.00,7.00,1000,1,6,0
+617,Fortune Rice Bran (Pouch),225.00,199.00,11.00,1000,1,6,0
+618,Fortune Rice Bran Health Oil (Jar),1050.00,1039.00,1.00,5000,5,6,0
+619,Fortune Rozana Basmati Rice,585.00,462.00,21.00,5000,5,6,0
+620,Fortune Soya Health Refined Soybean Oil,210.00,206.00,1.00,1000,1,2,0
+621,Fortune Soyabean Oil,210.00,181.00,13.00,1000,1,0,1
+622,Fortune Soyabean Oil,1005.00,999.00,0.00,5000,5,6,0
+623,Fortune Sunlite Refined Sunflower (Jar),925.00,925.00,0.00,5000,5,6,0
+624,Fortune Sunlite Refined Sunflower (Pouch),230.00,219.00,4.00,1000,1,6,0
+625,Fresh Chicken Boneless Cubes (Halal),215.00,204.00,5.00,500,500,1,0
+626,Fresh Chicken Curry Cut - Skinless (Halal),140.00,140.00,0.00,500,500,0,1
+627,Fresh Chicken Mince - Kheema (Halal),215.00,204.00,5.00,500,500,0,1
+628,Fresh Chicken Whole Leg - Skinless (Halal),165.00,157.00,4.00,500,500,1,0
+629,Fresh Mutton Curry Cut Cubes (Halal),465.00,442.00,4.00,500,500,1,0
+630,Fresh Mutton Mince - Kheema (Halal),515.00,495.00,3.00,500,500,1,0
+631,Funfoods Peanut Butter Creamy,169.00,169.00,0.00,400,400,1,0
+632,Funfoods Peanut Butter Crunchy,169.00,156.00,7.00,400,400,1,0
+633,Gala Cloth Poccha/Mop,125.00,113.00,9.00,58,1,6,0
+634,Gala Double Hockey Toilet Brush,150.00,135.00,10.00,58,1,6,0
+635,Gala EzeeSqueegee Wiper,150.00,135.00,10.00,58,1,6,0
+636,Gala Iron Bull Scrub Pad,140.00,126.00,10.00,174,3,6,0
+637,Gala Microfiber Magic Cloth 2-In-1,175.00,158.00,9.00,58,1,6,0
+638,Gala Microfiber Multipurpose Cloth,140.00,129.00,7.00,58,1,6,0
+639,Gala No Dust Broom,190.00,175.00,7.00,58,1,0,1
+640,Gala Scrubber Cleaner Home Everyday Scrub,35.00,34.00,2.00,58,1,6,0
+641,Gala Scrubber Pad,75.00,68.00,9.00,290,5,5,0
+642,Garlic,17.00,13.00,23.00,200,200,3,0
+643,"Garlic Indian ",11.00,9.00,18.00,100,100,3,0
+644,"Garnier Color Naturals CrΦme Hair Color, Shade 5 Light Brown",180.00,180.00,0.00,100,100,1,0
+645,Garnier Colour Naturals Hair Colour - 1 Natural Black,80.00,80.00,0.00,60,60,1,0
+646,"Garnier Skin Naturals, Micellar Cleansing Water",199.00,189.00,5.00,125,125,4,0
+647,Gellette Presto Ready Shaver,20.00,20.00,0.00,58,1,1,0
+648,Genteel Liquid Detegrent,320.00,320.00,0.00,2000,2,6,0
+649,"Gillete Mach3 ",260.00,234.00,10.00,116,2,6,0
+650,Gillette Classic Regular Pre Shave Foam,199.00,199.00,0.00,196,196,4,0
+651,Gillette Lemon Lime Shaving Foam,199.00,177.00,11.00,196,196,4,0
+652,Gillette Mach 3 Mens Razor Blades,499.00,460.00,7.00,232,4,4,0
+653,Gillette Mach 3 Start,249.00,249.00,0.00,116,2,6,0
+654,Gillette Mach 3 Turbo Cartridges,649.00,578.00,10.00,232,4,6,0
+655,Gillette Mach 3 Turbo Razor,349.00,325.00,6.00,58,1,5,0
+656,Gillette Pre Shave Foam - Classic Regular Skin,225.00,225.00,0.00,418,418,6,0
+657,"Gillette Presto Ready Shaver 5 Cartridges ",88.00,82.00,6.00,290,5,6,0
+658,Gillette Sensitive Shaving Foam,225.00,210.00,6.00,418,418,4,0
+659,"Gillette Venus Close & Clean Razor ",249.00,230.00,7.00,58,1,0,1
+660,Ginger,14.00,12.00,14.00,200,200,3,0
+661,Gits Dessert Mix China Grass Bombay Halwa,55.00,55.00,0.00,80,80,4,0
+662,Gits Gulab Jamun Instant Dessert Mix,99.00,89.00,10.00,200,200,6,0
+663,Gits Jalebi with Maker Dessert Mix,75.00,63.00,16.00,100,100,6,0
+664,Gits Khaman Dhokla Instant Snack Mix,65.00,61.00,6.00,180,180,6,0
+665,Gits Medu Vada Instant Snack Mix,90.00,86.00,4.00,200,200,6,0
+666,Gits Pav Bhaji Ready to Eat,110.00,85.00,22.00,300,300,6,0
+667,Gits Rice Dosa Instant Breakfast Mix,60.00,57.00,5.00,200,200,5,0
+668,Gits Veg Biryani Ready to Eat,110.00,99.00,10.00,265,265,6,0
+669,Glow & Lovely Advanced Multivitamin Face Cream,213.00,190.00,10.00,110,110,6,0
+670,Go Cheese  Spread Plain,99.00,94.00,5.00,200,200,6,0
+671,Go Cheese Pizza Blend Mozzarella + Cheddar,125.00,118.00,5.00,200,200,0,1
+672,Go Cheese Processed Angles Plain,100.00,95.00,5.00,160,160,6,0
+673,Go Cheese Processed Block,249.00,237.00,4.00,400,400,6,0
+674,Go Cheese Processed Squares,125.00,118.00,5.00,200,200,6,0
+675,Go Cheese Slice - Plain,140.00,133.00,5.00,200,200,6,0
+676,Go Cheese Spread - Four Pepper (Soft & Creamy),99.00,94.00,5.00,200,200,6,0
+677,Go Cheese Spread - Garlic,99.00,94.00,5.00,200,200,6,0
+678,Go Pizza Cheese,140.00,133.00,5.00,200,200,6,0
+679,Go Processed Cheese Block,125.00,119.00,4.00,200,200,6,0
+680,Godrej Aer Morning Misty Meadows Home Air Freshener,150.00,149.00,0.00,240,240,4,0
+681,"Godrej Aer Pocket, Bathroom Air Fragrance - Assorted Pack Of 3",160.00,160.00,0.00,30,30,6,0
+682,Godrej Aer Power Pocket - Long Lasting Bathroom Fragrance Floral Delight,55.00,55.00,0.00,10,10,6,0
+683,Godrej Aer Power Pocket - Long Lasting Bathroom Fragrance Lavender Bloom,55.00,55.00,0.00,10,10,4,0
+684,Godrej Aer Power Pocket Berry Rush,55.00,55.00,0.00,10,10,3,0
+685,Godrej Aer Spray Fresh Lush Green,150.00,126.00,16.00,240,240,2,0
+686,Godrej Cinthol Lime Refreshing Deo Soap,116.00,116.00,0.00,400,400,0,1
+687,Godrej Cinthol Lime Talc,55.00,55.00,0.00,100,100,3,0
+688,Godrej Easy 5 Minute Natural Brown 4 Hair Colour,29.00,29.00,0.00,20,20,5,0
+689,Godrej Easy Natural Black Hair Colour,25.00,25.00,0.00,20,20,5,0
+690,"Godrej Expert Creme Hair Natural Brown Colour ",30.00,30.00,0.00,20,20,6,0
+691,"Godrej Expert Rich CrΦme, Burgundy",33.00,33.00,0.00,20,20,6,0
+692,"Godrej Expert Rich CrΦme, Dark Brown",30.00,30.00,0.00,20,20,4,0
+693,"Godrej Expert Rich CrΦme, Natural Black",30.00,30.00,0.00,20,20,6,0
+694,Godrej Ezee Liquid Detergent,175.00,175.00,0.00,1000,1,6,0
+695,Godrej Good Night Gold Flash Liquid Vapouriser,89.00,89.00,0.00,60,60,0,1
+696,Godrej No.1 Bathing Soap û Lime & Aloe Vera,100.00,84.00,16.00,500,100,0,1
+697,Godrej No.1 Bathing Soap û Lime & Aloe Vera,149.00,149.00,0.00,600,600,6,0
+698,"Godrej No.1 Bathing Soap, Jasmine",84.00,84.00,0.00,400,100,0,1
+699,Godrej Nupur Henna,75.00,75.00,0.00,150,120,5,0
+700,Godrej Nupur û 100% Pure Henna (Mehendi),10.00,10.00,0.00,18,18,6,0
+701,Godrej Protekt,99.00,99.00,0.00,750,750,3,0
+702,Godrej Protekt Germ Fighter Handwash,99.00,99.00,0.00,750,750,6,0
+703,"Godrej Real Good Chicken Boneless Cubes ",275.00,248.00,9.00,450,450,0,1
+704,Godrej Real Good Chicken Breast Boneless,275.00,248.00,9.00,450,450,6,0
+705,Godrej Real Good Chicken Curry Cut,175.00,158.00,9.00,500,500,3,0
+706,"Godrej Real Good Chicken Drumstick ",265.00,239.00,9.00,500,500,2,0
+707,Godrej Real Good Chicken Kheema,255.00,230.00,9.00,450,450,3,0
+708,Godrej Real Good Chicken Leg Boneless,275.00,248.00,9.00,450,450,3,0
+709,"Godrej Real Good Chicken Legs ",210.00,189.00,10.00,116,2,1,0
+710,"Godrej Real Good Chicken Liver Sealed ",75.00,68.00,9.00,200,200,1,0
+711,Godrej Real Good Chicken Lollypop,175.00,158.00,9.00,580,10,1,0
+712,"Godrej Real Good Chicken Marinated Lollipop ",200.00,180.00,10.00,580,10,2,0
+713,Godrej Real Good Chicken Whole Pre-Cut,300.00,270.00,10.00,1000,1,4,0
+714,Godrej Real Good Marinated Hot & Grill Chicken,245.00,221.00,9.00,450,450,2,0
+715,"Godrej Yummiez Cheese Corn Nuggets ",230.00,230.00,0.00,400,400,4,0
+716,Godrej Yummiez Chicken Breakfast Salami,150.00,143.00,4.00,250,250,0,1
+717,Godrej Yummiez Chicken Lucknowi Seekh Kebab,260.00,234.00,10.00,400,400,4,0
+718,Godrej Yummiez Chicken Nuggets,325.00,293.00,9.00,500,500,1,0
+719,"Godrej Yummiez Chicken Punjabi Tikka ",295.00,266.00,9.00,360,360,6,0
+720,"Godrej Yummiez Chilli Chicken Sausages ",160.00,144.00,10.00,250,250,3,0
+721,Good Day Butter Cookies,10.00,10.00,0.00,75,75,0,1
+722,Good Knight Fabric Personal Mosquito Repellent Roll On,75.00,75.00,0.00,8,8,3,0
+723,Gowardhan Classic Block Fresh Paneer,89.00,81.00,8.00,200,200,6,0
+724,Gowardhan Cow Ghee Pouch,579.00,521.00,10.00,1000,1,6,0
+725,Gowardhan Ghee Jar,598.00,579.00,3.00,1000,1,6,0
+726,Gowardhan Ghee/Tuppa Jar,315.00,309.00,1.00,500,500,6,0
+727,Gowardhan Pure Ghee Pouch,295.00,281.00,4.00,500,500,6,0
+728,Guava,54.00,45.00,16.00,232,4,3,0
+729,Guava Thai,70.00,59.00,15.00,116,2,3,0
+730,Hajmola Anardana Digestive Tablets,45.00,42.00,6.00,120,180,2,0
+731,Hamam Soap Bar Neem Tulsi and Aloe Vera,58.00,58.00,0.00,150,150,6,0
+732,Happilo Premium 100% Natural Whole Cashews,335.00,235.00,29.00,200,200,6,0
+733,Happilo Premium Afghani Anjeer,365.00,256.00,29.00,200,200,2,0
+734,Happilo Premium International Queen Kalmi Dates,245.00,172.00,29.00,200,200,6,0
+735,Harpic Disinfectant Bathroom Cleaner Liquid Lemon,189.00,179.00,5.00,1000,1,6,0
+736,"Harpic Disinfectant Toilet Cleaner Liquid, Original - 1 L",178.00,178.00,0.00,1000,1,6,0
+737,Harpic Flushmatic In-Cistern Toilet Cleaner Blocks Marine,154.00,143.00,7.00,100,100,4,0
+738,Harpic Germ & Stain Blaster Disinfectant Toilet Cleaner Floral,148.00,137.00,7.00,750,750,6,0
+739,Harpic Hygienic Toilet Cleaner Rim Block Citrus,82.00,77.00,6.00,26,26,6,0
+740,Harpic Hygienic Toilet Cleaner Rim Block Jasmine,82.00,77.00,6.00,26,26,4,0
+741,"Harpic Lemon Bathroom Cleaner ",95.00,86.00,9.00,500,500,6,0
+742,Harpic Power Fresh 6 Toilet Cleaner Rim Block Floral Delight,188.00,169.00,10.00,35,35,6,0
+743,Harpic Power Fresh 6 Toilet Cleaner Rim Block Marine Splash,188.00,169.00,10.00,35,35,4,0
+744,"Head & Shoulders 2 In 1 Anti Dandruff Shampoo Conditioner ",195.00,174.00,10.00,180,180,4,0
+745,Head & Shoulders 2 In 1 Anti Dandruff Smooth & Silky Shampoo+Conditioner,375.00,334.00,10.00,340,340,6,0
+746,Head & Shoulders 2-in-1 Active Protect Shampoo,375.00,338.00,9.00,340,340,6,0
+747,Head & Shoulders 2-in-1 Cool Menthol Anti Dandruff Shampoo + Conditioner,375.00,375.00,0.00,340,180,1,0
+748,Head & Shoulders Anti Dandruff Anti Hairfall Shampoo,285.00,285.00,0.00,340,240,5,0
+749,Head & shoulders Anti Dandruff Shampoo Cool Menthol,170.00,170.00,0.00,180,180,6,0
+750,Head & Shoulders Anti Dandruff Shampoo Cool Menthol,295.00,266.00,9.00,340,340,6,0
+751,Head & Shoulders Anti-Dandruff Smooth & Silky Shampoo,150.00,150.00,0.00,180,180,4,0
+752,Head & Shoulders Anti-Dandruff Smooth & Silky Shampoo,285.00,266.00,6.00,340,340,6,0
+753,"Head & Shoulders Shampoo + Conditioner - 2-In-1, Cool Menthol",365.00,365.00,0.00,340,340,1,0
+754,Hem Mantra Masala Agarbatti,85.00,79.00,7.00,50,50,1,0
+755,Hershey's Caramel Syrup,230.00,230.00,0.00,623,623,1,0
+756,Hersheys Chocolate Almond Syrup,200.00,200.00,0.00,450,450,2,0
+757,Hershey's Chocolate Flavour Syrup,220.00,205.00,6.00,623,680,6,0
+758,Hershey's Chocolate Milk Booster,200.00,200.00,0.00,450,450,6,0
+759,Hershey's Chocolate Syrup,95.00,95.00,0.00,200,200,4,0
+760,Hershey's Cocoa - Natural Unsweetened,270.00,243.00,10.00,225,225,4,0
+761,Hershey's Cocoa + Almond Spread,295.00,266.00,9.00,350,350,0,1
+762,Hershey's Cocoa Powder,95.00,95.00,0.00,70,70,5,0
+763,Hershey's Cocoa Spread,295.00,295.00,0.00,350,350,3,0
+764,Hershey's Hot Chocolate Powder,210.00,210.00,0.00,250,250,4,0
+765,Hershey's Syrup Delicious Strawberry,95.00,95.00,0.00,200,200,1,0
+766,Himalaya Anti Dandruff Shampoo,140.00,126.00,10.00,200,200,1,0
+767,Himalaya Anti Dandruff Shampoo,140.00,128.00,8.00,200,200,2,0
+768,Himalaya Anti Dandruff Shampoo,260.00,213.00,18.00,400,400,1,0
+769,Himalaya Anti Hair Fall Shampoo,130.00,114.00,12.00,200,200,2,0
+770,Himalaya Anti Hair Fall Shampoo,490.00,367.00,25.00,700,700,4,0
+771,Himalaya Anti-Hair Fall Shampoo,230.00,188.00,18.00,400,400,1,0
+772,Himalaya Baby Lotion,165.00,145.00,12.00,200,200,3,0
+773,Himalaya Baby Lotion,300.00,264.00,12.00,400,400,1,0
+774,Himalaya Baby Nourishing Massage Oil,200.00,160.00,20.00,200,250,2,0
+775,Himalaya Baby Powder,80.00,73.00,8.00,100,100,4,0
+776,Himalaya Baby Powder,235.00,188.00,20.00,400,400,6,0
+777,Himalaya Cold Balm,125.00,113.00,9.00,45,45,6,0
+778,Himalaya Diaper Rash Cream,80.00,72.00,10.00,20,20,2,0
+779,Himalaya Gentle Baby Bath,165.00,150.00,9.00,200,200,6,0
+780,Himalaya Gentle Baby Shampoo,170.00,146.00,14.00,200,200,6,0
+781,Himalaya Gentle Baby Shampoo,320.00,265.00,17.00,400,400,6,0
+782,HImalaya Gentle Baby Wipes,200.00,180.00,10.00,72,72,3,0
+783,Himalaya Men Pimple Clear Neem Face Wash,180.00,163.00,9.00,100,100,2,0
+784,Himalaya Moisturising Aloe Vera Facial Wipes,100.00,90.00,10.00,25,25,6,0
+785,Himalaya Prickly Heat Baby Powder,90.00,81.00,10.00,100,100,6,0
+786,Himalaya Purifying Neem Face Wash,170.00,153.00,10.00,150,150,6,0
+787,Himalaya Purifying Neem Face Wash Tube,270.00,229.00,15.00,300,300,6,0
+788,"Hit Cockroach Killer Spray ",101.00,98.00,2.00,200,200,4,0
+789,Hit Flower Lime Fragrance Insect Killer Spray,182.00,176.00,3.00,400,400,6,0
+790,Hit Lime Fresh Flying Insect Killer,269.00,269.00,0.00,385,385,6,0
+791,Horlicks Protein Plus Chocolate,270.00,270.00,0.00,200,200,2,0
+792,iD Curd Cup,60.00,60.00,0.00,400,400,6,0
+793,iD Curd Pouch,35.00,34.00,2.00,400,400,6,0
+794,"iD Idli & Dosa Batter ",80.00,68.00,15.00,1000,1,6,0
+795,"iD Malabar Parota ",80.00,72.00,10.00,400,400,4,0
+796,iD Natural Paneer,105.00,99.00,5.00,200,200,6,0
+797,iD Wheat Lachha Paratha,80.00,70.00,12.00,400,400,6,0
+798,India Gate Basmati Rice,210.00,210.00,0.00,1000,1,0,1
+799,Indulekha Bhringa Hair Oil,432.00,367.00,15.00,100,100,6,0
+800,"Iodex Body Pain Expert ",40.00,39.00,2.00,8,8,6,0
+801,ITC Master Chef Butter Chicken,75.00,52.00,30.00,80,80,6,0
+802,ITC Master Chef Cheesy Corn Triangles,160.00,152.00,5.00,320,320,0,1
+803,ITC Master Chef Chicken Galouti Kebab,170.00,162.00,4.00,210,210,2,0
+804,ITC Master Chef Chicken Seekh Kabab,325.00,325.00,0.00,500,500,6,0
+805,ITC Master Chef Classic Aloo Tikki,80.00,72.00,10.00,320,320,3,0
+806,"ITC Master Chef Crispy Chicken Fries ",170.00,162.00,4.00,280,280,3,0
+807,ITC Master Chef Hyderabadi Biryani,75.00,52.00,30.00,80,80,5,0
+808,ITC Master Chef Lebanese Falafel Kebab,130.00,124.00,4.00,230,230,4,0
+809,ITC Master Chef Vegetable Biryani Cooking Paste,75.00,52.00,30.00,80,80,5,0
+810,ITC Master Chef Veggie Pizza Pocket,170.00,162.00,4.00,340,340,4,0
+811,Japanese Choice Udon Noodles,295.00,266.00,9.00,250,250,6,0
+812,Jivana Jaggery,100.00,100.00,0.00,950,950,2,0
+813,Johnson's Baby Cream,150.00,150.00,0.00,100,100,6,0
+814,Johnson's Baby Lotion,100.00,100.00,0.00,100,100,4,0
+815,Johnson's Baby No More Tears Baby Shampoo,98.00,98.00,0.00,100,100,5,0
+816,Johnson's Baby Oil,115.00,115.00,0.00,100,100,4,0
+817,Johnson's Baby Oil,200.00,200.00,0.00,200,200,6,0
+818,Johnson's Baby Powder,143.00,143.00,0.00,200,200,6,0
+819,Johnson's Baby Powder,235.00,235.00,0.00,400,400,6,0
+820,Johnson's Baby Shampoo,180.00,180.00,0.00,200,200,6,0
+821,Johnson's Baby Skincare Wipes,79.00,74.00,6.00,1160,20,6,0
+822,Johnson's Baby Skincare Wipes,245.00,221.00,9.00,72,72,6,0
+823,Johnson's Baby Soap,70.00,70.00,0.00,100,100,6,0
+824,Johnson's Baby Soap,105.00,105.00,0.00,150,150,6,0
+825,Johnson's Baby Top To Toe Bath Body Wash,165.00,165.00,0.00,210,210,4,0
+826,Kapiva Thar Aloe Vera Juice,299.00,254.00,15.00,1000,1,6,0
+827,Kapiva Wild Amla Juice,249.00,212.00,14.00,1000,1,6,0
+828,Kapiva Wild Tulsi Giloy Juice |,400.00,340.00,15.00,1000,1,1,0
+829,"Karachi Bakery Cashew Biscuits ",210.00,199.00,5.00,400,400,4,0
+830,KelloggÆs Chocos Protein And Fibre Of 1 Roti,499.00,444.00,11.00,1200,1,6,0
+831,Kellogg's All Bran Wheat Flakes,220.00,205.00,6.00,425,425,5,0
+832,Kellogg's Almonds And Cranberries Granola,330.00,310.00,6.00,460,460,6,0
+833,Kelloggs Chocos,170.00,160.00,5.00,385,385,4,0
+834,Kellogg's Chocos,130.00,117.00,10.00,250,250,6,0
+835,Kellogg's Chocos,299.00,269.00,10.00,700,700,4,0
+836,Kelloggs Chocos - Moons & Stars,660.00,396.00,40.00,1200,1,4,0
+837,Kellogg's Chocos Combo Pack,60.00,56.00,6.00,156,156,0,1
+838,Kelloggs Chocos Fills Double Chocolat,99.00,88.00,11.00,175,175,6,0
+839,Kelloggs Chocos Fills Double Chocolaty,185.00,165.00,10.00,250,250,5,0
+840,Kelloggs Chocos Moon & Stars,330.00,294.00,10.00,680,680,6,0
+841,Kelloggs Corn Flakes,99.00,86.00,13.00,250,250,6,0
+842,Kellogg's Corn Flakes,425.00,383.00,9.00,1000,1,1,0
+843,Kelloggs Corn Flakes With Real Strawberry Pure,265.00,236.00,10.00,575,575,0,1
+844,Kellogg's Crunchy Bites Chocos,190.00,171.00,10.00,375,375,6,0
+845,Kellogg's Crunchy Fruit & Nut Breakfast Cereals Muesli,445.00,401.00,9.00,750,750,6,0
+846,Kellogg's Crunchy Granola Chocolate & Almonds,330.00,294.00,10.00,450,450,3,0
+847,"Kellogg's Crunchy Granola Honey, Almonds, Strawberries & Pumpkin Seeds",330.00,294.00,10.00,450,450,1,0
+848,Kelloggs Muesli - With 22% Fruit Magic,320.00,288.00,10.00,500,500,5,0
+849,Kellogg's Muesli 20% Nuts Delight,320.00,320.00,0.00,500,500,6,0
+850,Kellogg's Muesli Nuts Delight,425.00,383.00,9.00,750,750,3,0
+851,Kellogg's No Added Sugar Muesli,335.00,298.00,11.00,500,500,6,0
+852,Kellogg's Original Corn Flakes,185.00,175.00,5.00,475,475,6,0
+853,Kellogg's Original Corn Flakes,310.00,290.00,6.00,875,875,6,0
+854,Kellogg's Real Almond & Honey Corn Flakes,175.00,158.00,9.00,300,300,6,0
+855,Kellogg's Real Almond & Honey Corn Flakes,370.00,324.00,12.00,650,650,3,0
+856,Kellogg's Real Almond & Honey Corn Flakes,550.00,520.00,5.00,1000,1,3,0
+857,Kellogg's Real Honey Corn Flakes,290.00,267.00,7.00,630,630,5,0
+858,Kelloggs Special K,210.00,192.00,8.00,435,435,5,0
+859,Kellogg's Special K Original Corn Flakes,140.00,133.00,5.00,290,290,1,0
+860,Kellogg's Special K Original Corn Flakes,399.00,355.00,11.00,900,900,6,0
+861,Keya Italian Pizza Oregano,109.00,97.00,11.00,80,80,0,1
+862,Keya Italian Seasoning,109.00,98.00,10.00,35,35,6,0
+863,Keya Oregano,109.00,98.00,10.00,9,9,5,0
+864,Keya Piri Piri | Exotic Spices Mix,109.00,87.00,20.00,80,80,6,0
+865,Keya Pizza Seasoning,109.00,90.00,17.00,45,45,6,0
+866,Keya Wonder Red Hot Chilli Flakes,89.00,80.00,10.00,40,40,2,0
+867,"Kissan Mixed Fruit Jam ",155.00,155.00,0.00,500,500,0,1
+868,Kissan Pineapple Jam,165.00,149.00,9.00,500,500,1,0
+869,Kitchen Of India Ready-To-Eat Pindi Channa,110.00,77.00,30.00,285,285,2,0
+870,Kitchens Of India Chicken Chettinad,200.00,140.00,30.00,285,285,1,0
+871,"Kitchens Of India Chicken Darbari ",200.00,140.00,30.00,285,285,4,0
+872,Kitchens of India Dal Bukhara Gravy Mix,110.00,77.00,30.00,285,285,6,0
+873,Kitchens Of India Dal Makhani,110.00,77.00,30.00,285,285,1,0
+874,Kitchens Of India Mughlai Paneer,160.00,112.00,30.00,285,285,4,0
+875,Kitchens Of India Murgh Methi,220.00,154.00,30.00,285,285,5,0
+876,Kitchens Of India Mutter Paneer,130.00,124.00,4.00,285,285,6,0
+877,Kitchens of India Mutter Paneer Mix,120.00,84.00,30.00,285,285,4,0
+878,Kitchens Of India Palak Paneer,130.00,91.00,30.00,285,285,6,0
+879,Kitchens Of India Rajma Masala,110.00,77.00,30.00,285,285,5,0
+880,Kitchens Of India Yellow Dal Tadka,110.00,77.00,30.00,285,285,6,0
+881,Kiwi Dranex Drain Cleaner,135.00,122.00,9.00,348,6,1,0
+882,Knorr Chinese Hot And Sour Veg Soup,55.00,53.00,3.00,43,43,1,0
+883,"Knorr Classic Tomato Soup With 100% Real Vegetabls, No Added Preservatives",55.00,55.00,0.00,53,53,6,0
+884,"Knorr International Mexican Tomato Corn Soup ",65.00,61.00,6.00,52,52,3,0
+885,Knorr Sweet Corn Chicken Soup,55.00,55.00,0.00,42,42,2,0
+886,"Kurkure Green Chutney, Rajasthani Style",20.00,20.00,0.00,90,90,0,1
+887,"Ladies Finger ",14.00,12.00,14.00,250,250,3,0
+888,Lakme Sun Expert,225.00,225.00,0.00,60,60,6,0
+889,Laughing Cow Cheese 8 Portion 120Gm Imported,110.00,110.00,0.00,120,120,6,0
+890,Lemon,75.00,63.00,16.00,200,200,3,0
+891,Lettuce Green,23.00,19.00,17.00,100,100,3,0
+892,Lettuce Iceberg,25.00,21.00,16.00,250,250,3,0
+893,Lettuce Red,20.00,17.00,15.00,100,100,3,0
+894,Lifebuoy Germ Protection Care Soap Bar,30.00,29.00,3.00,100,125,3,0
+895,Lijjat Garlic Papad,60.00,57.00,5.00,200,200,5,0
+896,Lijjat Moong Papad,60.00,57.00,5.00,200,200,0,1
+897,Lijjat Udad Mini Papad,60.00,56.00,6.00,200,200,6,0
+898,Lijjat Urad Papad,60.00,57.00,5.00,200,200,0,1
+899,Listerine Cool Mint Mouthwash - Mild Taste,150.00,135.00,10.00,250,250,6,0
+900,Listerine Fresh Burst Mouthwash,140.00,126.00,10.00,250,250,4,0
+901,Listerine Fresh Burst Mouthwash,285.00,263.00,7.00,500,500,6,0
+902,Listerine Original Mouthwash,55.00,50.00,9.00,80,80,6,0
+903,Listerine Original Mouthwash,150.00,135.00,10.00,250,250,6,0
+904,Livon Anti-Frizz Serum,250.00,225.00,10.00,100,100,3,0
+905,Lizol Disinfectant Surface & Floor Cleaner Liquid Citrus,205.00,188.00,8.00,975,975,3,0
+906,Lizol Disinfectant Surface & Floor Cleaner Liquid Floral,103.00,97.00,5.00,500,500,6,0
+907,Lizol Disinfectant Surface & Floor Cleaner Liquid Floral,205.00,188.00,8.00,975,975,6,0
+908,Lizol Disinfectant Surface & Floor Cleaner Liquid Jasmine,103.00,97.00,5.00,500,500,6,0
+909,Lizol Disinfectant Surface & Floor Cleaner Liquid Pine,205.00,188.00,8.00,975,975,6,0
+910,Lizol Double Concentrate Disinfectant Floor Cleaner Citrus,325.00,308.00,5.00,900,900,6,0
+911,Lizol Double Concentrate Disinfectant Floor Cleaner Citrus,650.00,598.00,8.00,1900,1,6,0
+912,Lizol Double Concentrate Disinfectant Floor Cleaner Lavender,325.00,292.00,10.00,900,900,6,0
+913,L'Oreal 6 Oil Nourish Conditioner,135.00,135.00,0.00,192,192,1,0
+914,L'Oreal Anti Hair Fall Conditioner,199.00,199.00,0.00,192,192,6,0
+915,L'Oreal Casting Creme Ebony Black Hair Color,550.00,550.00,0.00,159,87,6,0
+916,L'Oreal Paris Casting Creme Gloss Hair Color (Dark Brown 400),550.00,550.00,0.00,159,159,4,0
+917,"L'Oreal Paris Casting Creme Gloss Hair Color, Medium Brown 500",550.00,550.00,0.00,160,159,4,0
+918,L'Oreal Paris Color Protect Conditioner,199.00,199.00,0.00,192,192,3,0
+919,L'Oreal Paris Color Protect Shampoo,282.00,282.00,0.00,360,360,3,0
+920,L'Oreal Paris Dream Lengths Conditioner,199.00,199.00,0.00,193,193,1,0
+921,L'Oreal Paris Dream Lengths Conditioner,209.00,209.00,0.00,193,193,3,0
+922,L'Oreal Paris Dream Lengths Shampoo,149.00,149.00,0.00,192,192,6,0
+923,"L'Oreal Paris Excellence Creme Hair Color, 1 Black",620.00,620.00,0.00,172,172,1,0
+924,"L'Oreal Paris Excellence Creme Hair Color, 3 Dark Brown/Natural Darkest Brown",620.00,620.00,0.00,172,172,6,0
+925,"L'Oreal Paris Excellence Creme Hair Color, 3.16 Burgundy",550.00,550.00,0.00,159,172,3,0
+926,"L'Oreal Paris Excellence Creme Hair Color, 4 Natural Brown/Natural Dark Brown",620.00,620.00,0.00,172,172,1,0
+927,"L'Oreal Paris Excellence Creme Hair Color, 4.25 Aishwarya's Brown",620.00,620.00,0.00,172,172,6,0
+928,L'Oreal Paris Shine Masque Royal Jelly Hair Colour,550.00,550.00,0.00,88,87,3,0
+929,L'Oreal Paris Total Repair 5 Conditioner,199.00,199.00,0.00,192,180,6,0
+930,L'Oreal Paris Total Repair 5 Shampoo,265.00,265.00,0.00,396,360,2,0
+931,"Lotte Choco Pie ",80.00,72.00,10.00,168,168,3,0
+932,"Lotte Choco Pie ",140.00,131.00,6.00,336,336,2,0
+933,"Lotte Choco Pie ",150.00,120.00,20.00,696,12,6,0
+934,Lotte Choco Pie Chocolate Cake,25.00,25.00,0.00,56,56,6,0
+935,Lotte Choco Pie Cocoa Pie,90.00,81.00,10.00,168,168,6,0
+936,Lux International Creamy White Soap Bar,35.00,34.00,2.00,75,75,6,0
+937,Lux International Creamy White Soap Bar,70.00,63.00,10.00,125,125,6,0
+938,Madhur Pure And Hygienic Sugar,295.00,266.00,9.00,5000,5,0,1
+939,Madhur Sugar,60.00,56.00,6.00,1000,1,0,1
+940,Maggi 2 Minute Masala Noodles,12.00,12.00,0.00,70,70,6,0
+941,Maggi 2-Minute Instant Noodles - Masala,44.00,44.00,0.00,280,280,0,1
+942,Maggi Chilly Chow Cuppa Noodles,50.00,50.00,0.00,70,70,0,1
+943,Maggi Coconut Milkpowder,100.00,100.00,0.00,100,100,6,0
+944,Maggi Ghee Tadka Upma Express Pouch,25.00,25.00,0.00,65,65,6,0
+945,Maggi Hot & Sweet - Tomato Chilli Sauce,170.00,153.00,10.00,1000,1,1,0
+946,Maggi Hot & Sweet Tomato Chilli Sauce,115.00,115.00,0.00,500,500,1,0
+947,Maggi Imli Sauce Pichkoo,22.00,22.00,0.00,90,90,6,0
+948,Maggi Magic Cubes Chicken,40.00,39.00,2.00,40,40,0,1
+949,Maggi Magic Cubes Extra Chicken,40.00,39.00,2.00,48,48,6,0
+950,Maggi Magic Cubes Extra Chicken,199.00,179.00,10.00,240,240,6,0
+951,Maggi Magic Cubes Extra Chicken,199.00,199.00,0.00,240,240,2,0
+952,Maggi Masala Ae Magic,58.00,54.00,6.00,72,72,0,1
+953,Maggi Rich Tomato Ketchup,105.00,100.00,4.00,500,500,2,0
+954,Maggi Special Masala Spicy Yummy Noodles,72.00,72.00,0.00,280,280,0,1
+955,Mamaearth 100% Natural Berry Blast Kids Toothpaste,149.00,134.00,10.00,50,50,4,0
+956,Mamaearth Daily Moisturizing Lotion For Babies,199.00,199.00,0.00,200,200,6,0
+957,Mamaearth Deeply Nourishing wash for Babies,199.00,199.00,0.00,200,200,4,0
+958,Mamaearth Moisturizing Baby Bath Soap,249.00,249.00,0.00,150,150,4,0
+959,Mamaearth Onion Hair Oil,399.00,359.00,10.00,150,150,6,0
+960,Mamaearth Skin Correct Face Serum,599.00,509.00,15.00,30,30,1,0
+961,Mamaearth Ubtan Body Lotion,399.00,339.00,15.00,400,400,4,0
+962,Mamaearth Ubtan Face Scrub Turmeric & Walnut,349.00,314.00,10.00,100,100,1,0
+963,Mamaearth Vitamin C Face Toner,399.00,399.00,0.00,200,200,1,0
+964,"MamyPoko Pants Extra Absorb Diapers, New Born",299.00,279.00,6.00,28,28,5,0
+965,"MamyPoko Pants Standard Diapers, Extra Large (12 - 17 kg)",399.00,369.00,7.00,26,26,0,1
+966,Mangalam Camphor,100.00,90.00,10.00,50,50,6,0
+967,Mangalam Camphor Tablet Jar,280.00,252.00,10.00,100,100,6,0
+968,"Mangaldeep Rose Puja Agarbatti ",65.00,59.00,9.00,120,120,4,0
+969,Mango Raw,60.00,50.00,16.00,500,500,3,0
+970,"Masala Oats Masala & Coriander ",195.00,176.00,9.00,500,500,5,0
+971,Maybelline New York Colossal Kajal Black,149.00,149.00,0.00,NULL,0,2,0
+972,Maybelline New York Colossal Kajal Super Black,300.00,275.00,8.00,NULL,0,3,0
+973,McCain Aloo Tikki,110.00,105.00,4.00,400,400,6,0
+974,McCain Chilli Cheesy Nuggets,130.00,124.00,4.00,250,250,1,0
+975,McCain Chilli Garlic Potato Bites Crunchy Potato Nuggets,125.00,118.00,5.00,420,420,1,0
+976,McCain Crazy Fries Masala MixHot 'n' Tangy,120.00,114.00,5.00,400,400,6,0
+977,Mccain Emotibites - Crispy Happy Potato Snack,130.00,129.00,0.00,415,415,6,0
+978,McCain French Fries,120.00,114.00,5.00,420,420,1,0
+979,McCain French Fries Crisp & Delicious,175.00,167.00,4.00,750,750,3,0
+980,"McCain Herb & Garlic Crazy Fries Masala Mix ",120.00,114.00,5.00,400,400,5,0
+981,McCain Masala - Fries,120.00,114.00,5.00,375,375,3,0
+982,McCain New Mini Samosa with Cheese Corn Style Filling,120.00,118.00,1.00,240,240,2,0
+983,McCain New Mini Samosa with Cheese Pizza Style Filling,120.00,118.00,1.00,240,240,3,0
+984,McCain Potato Cheese Shotz,130.00,124.00,4.00,250,250,6,0
+985,McCain Smiles - Pudina Chatka,120.00,114.00,5.00,375,375,3,0
+986,McCain Smiles Cripsy Happy Potatoes,120.00,114.00,5.00,415,415,6,0
+987,McCain Super Wedges,120.00,111.00,7.00,400,400,6,0
+988,McCain Veggie Burger Patty,115.00,111.00,3.00,360,360,6,0
+989,McCain Veggie Fingers,117.00,111.00,5.00,400,400,6,0
+990,McVitie's Butter Cookies,30.00,27.00,10.00,200,200,6,0
+991,McVitie's Marie biscuits with Goodness of Calcium,30.00,30.00,0.00,250,250,6,0
+992,McVitie's Oat Cookies,45.00,45.00,0.00,120,120,2,0
+993,Methi,30.00,25.00,16.00,250,250,3,0
+994,"Mint Leaves ",11.00,9.00,18.00,100,100,3,0
+995,Mixed Sprouts,35.00,29.00,17.00,200,200,3,0
+996,Moi Soi  Black Bean Sauce - Dip Spread Stir Fry & Marinade,280.00,140.00,50.00,175,175,5,0
+997,Moi Soi Kung Pao Sauce - For Stir Fry Marinade Spread & Dip,280.00,140.00,50.00,175,175,5,0
+998,Moi Soi Manchurian Sauce - For Stir Fry Marinade Spread & Dip,280.00,140.00,50.00,175,175,6,0
+999,Moi Soi Sichuan Chilli Oil- For Stir Fry Marinade Spread & Dip,280.00,140.00,50.00,175,175,5,0
+1000,Moong Sprouts,35.00,29.00,17.00,200,200,0,1
+1001,Moov Cream Regular,50.00,47.00,6.00,10,10,4,0
+1002,Moov Fast Pain Relief Cream,189.00,160.00,15.00,50,50,6,0
+1003,Moov Pain Releiver Spray,290.00,246.00,15.00,80,80,6,0
+1004,Moov Pain Relief Specialist,75.00,71.00,5.00,15,15,6,0
+1005,Moov Pain Relief Specialist Spray,149.00,141.00,5.00,35,35,5,0
+1006,"Mortein Cockroach Killer Spray, Crawling insect killer with Deep-Reach Nozzle",189.00,179.00,5.00,425,425,2,0
+1007,Mortein Dual All Insect Killer Spray,280.00,252.00,10.00,600,600,6,0
+1008,Mortein PowerGard Rat Kill Cake,64.00,60.00,6.00,100,100,6,0
+1009,Mother Dairy Classic Curd,30.00,29.00,3.00,400,400,6,0
+1010,Mother Dairy Toned Milk Pouch,25.00,25.00,0.00,500,500,4,0
+1011,Mother Dairy Ultra Full Cream Milk,31.00,31.00,0.00,500,500,4,0
+1012,Mother's Recipe Bhel Puri Chutney,55.00,50.00,9.00,200,200,4,0
+1013,Mother's Recipe Ginger And Garlic Paste,50.00,38.00,24.00,200,200,0,1
+1014,Mother's Recipe Gujrati Gorkeri Pickle,140.00,126.00,10.00,500,500,3,0
+1015,"Mother's Recipe Lime Pickle ",120.00,114.00,5.00,400,400,1,0
+1016,Mother's Recipe Madras Appalam,50.00,45.00,10.00,100,100,6,0
+1017,"Mother's Recipe Mango Pickle ",120.00,120.00,0.00,400,400,1,0
+1018,Mother's Recipe Mixed Pickle,85.00,77.00,9.00,300,300,2,0
+1019,"Mother's Recipe Mixed Pickle ",115.00,110.00,4.00,400,400,0,1
+1020,Mothers Recipe Papad - Sabudana With Rock Salt,31.00,28.00,9.00,70,70,0,1
+1021,Mothers Recipe Papad Chana Masala,79.00,71.00,10.00,200,200,6,0
+1022,Mother's Recipe Paste Ginger & Garlic,76.00,68.00,10.00,300,300,4,0
+1023,Mother's Recipe Pickle - Mango,125.00,113.00,9.00,400,500,6,0
+1024,Mother's Recipe Pickle - Mango,149.00,109.00,26.00,500,500,4,0
+1025,Mother's Recipe Pickle - Mixed,149.00,109.00,26.00,500,500,6,0
+1026,Mother's Recipe Pickle - Red Stuffed Chilli,145.00,129.00,11.00,400,400,3,0
+1027,Mother's Recipe Potato Papad,31.00,28.00,9.00,70,75,0,1
+1028,Mother's Recipe Punjabi Teekha Mang Pickle,120.00,108.00,10.00,400,400,4,0
+1029,Mothers Recipe Rice Papad Ajwain,24.00,24.00,0.00,75,75,0,1
+1030,Mother's Recipe Tamarind Paste,50.00,49.00,2.00,200,200,2,0
+1031,"Mothers Recipe Tamrind Date Chutney ",55.00,50.00,9.00,200,200,2,0
+1032,Mr Muscle Dranex Drain Cleaner Kiwi,160.00,149.00,6.00,375,375,4,0
+1033,MTR 3 Min Poha,25.00,25.00,0.00,60,60,6,0
+1034,MTR 3 Minute Breakfast - Magic Masala Upma,25.00,25.00,0.00,60,60,6,0
+1035,MTR Breakfast Khatta Meetha Poha Mix,25.00,20.00,20.00,60,60,6,0
+1036,MTR Dal Fry,110.00,110.00,0.00,300,300,5,0
+1037,MTR Dal Makhani,110.00,110.00,0.00,300,300,4,0
+1038,MTR Idli/Dosa/Chilly Chutney Powder,115.00,115.00,0.00,200,200,3,0
+1039,MTR Instant Gulab Jamun Mix,195.00,176.00,9.00,500,500,6,0
+1040,MTR Masala - Sambar Powder,115.00,115.00,0.00,200,200,4,0
+1041,MTR Paneer Butter Masala & Veg Pulao,175.00,158.00,9.00,375,375,4,0
+1042,"MTR Ready To Eat Palak Paneer ",135.00,120.00,11.00,300,300,6,0
+1043,MTR Ready To Eat Paneer Butter Masala,135.00,122.00,9.00,300,300,2,0
+1044,MTR Ready to Eat Pav Bhaji,110.00,110.00,0.00,300,300,6,0
+1045,"MTR Roasted Vermicelli ",55.00,55.00,0.00,400,400,1,0
+1046,"MTR Roasted Vermicelli ",105.00,105.00,0.00,850,850,4,0
+1047,"MTR Seviyan Vermicelli ",42.00,42.00,0.00,400,400,2,0
+1048,MTR Upma,50.00,45.00,10.00,160,160,6,0
+1049,MTR Uttapam Mix,165.00,156.00,5.00,500,500,6,0
+1050,MTR Vada Breakfast,200.00,200.00,0.00,500,500,1,0
+1051,MTR Vegetable Upma,25.00,25.00,0.00,60,60,0,1
+1052,MTR Vermicelli Payasam,75.00,75.00,0.00,180,180,6,0
+1053,Muskmelon,42.00,35.00,16.00,58,1,3,0
+1054,Nestle A+ Actiplus Probiotic Dahi Plain Curd,78.00,75.00,3.00,400,400,5,0
+1055,Nestle A+ Nourish Dahi,35.00,34.00,2.00,200,200,6,0
+1056,Nestle A+ Nourish Dahi,70.00,68.00,2.00,400,400,6,0
+1057,Nestle A+ Slim Dahi - Low Fat,78.00,75.00,3.00,400,400,0,1
+1058,Nestle A+ Slim Milk,89.00,89.00,0.00,1000,1,0,1
+1059,Nestle Ceregrow Multigrain Cereal with Milk and Fruits - 3 to 6 years,292.00,292.00,0.00,300,300,6,0
+1060,Nestle Cerelac 5 Grains & Fruits Cereal,288.00,288.00,0.00,300,300,6,0
+1061,Nestle Cerelac Baby Cereal with Milk 5 Grains & Vegetables from 18 to 24 Month,279.00,279.00,0.00,300,300,5,0
+1062,Nestle Cerelac Baby Cereal With Milk Wheat-Rice Mixed Fruit,261.00,261.00,0.00,300,300,6,0
+1063,Nestle Cerelac Wheat - Stage 1,190.00,190.00,0.00,300,300,6,0
+1064,Nestle Everyday Dairy Whitener,210.00,210.00,0.00,400,400,4,0
+1065,Nestle Lactogen Stage 2 Follow-up Formula Powder,340.00,340.00,0.00,400,400,2,0
+1066,Nestle Milkmaid,132.00,128.00,3.00,400,400,6,0
+1067,"Nestle Nan Pro 4 Follow Up Formula Powder For Older Infants ",620.00,620.00,0.00,400,400,1,0
+1068,Nestle Nestle Nan Pro Follow-Up Formula,650.00,650.00,0.00,400,400,6,0
+1069,NestlΘ CERELAC Baby Cereal with Milk,272.00,272.00,0.00,300,300,1,0
+1070,Neutrogena Deep Clean Facial Cleanser,130.00,130.00,0.00,50,50,4,0
+1071,Neutrogena Deep Clean Foaming Cleanser,130.00,115.00,11.00,50,50,2,0
+1072,Neutrogena Ultra Sheer Dry Touch SPF 50+ Sunblock Sunscreen Lotion,250.00,225.00,10.00,30,30,3,0
+1073,"New Kellogg's Muesli with 21% Fruit, Nut & Seeds",325.00,305.00,6.00,500,500,6,0
+1074,Nimyle Lemongrass Floor Cleaner,165.00,156.00,5.00,975,975,5,0
+1075,Nissin Cup Noodles Tangy Tomato,50.00,45.00,10.00,70,70,2,0
+1076,"Nivea Body Lotion Aloe Hydration For Normal Skin ",275.00,247.00,10.00,200,200,6,0
+1077,Nivea Body Milk Lotion for Very Dry Skin,399.00,319.00,20.00,400,400,6,0
+1078,Nivea Body Shea Smooth with Shea Butter for Dry Skin,425.00,340.00,20.00,400,9,5,0
+1079,"Nivea Cocoa Nourish Body Lotion With Coconut Oil & Cocoa Butter For Very Dry Skin ",299.00,247.00,17.00,200,200,5,0
+1080,"Nivea Creme All Season Multi-Purpose Cream ",175.00,157.00,10.00,100,100,4,0
+1081,"Nivea Creme, All Season Multi-Purpose Cream",175.00,158.00,9.00,100,100,6,0
+1082,Nivea Lip Balm Original Care for 24h Moisture with Shea Butter & Natural Oils,140.00,119.00,15.00,5,4,6,0
+1083,Nivea Lip Balm Soft Rose for 24h Moisture with Natural Oils Delicate Rose Shine,185.00,169.00,8.00,5,4,6,0
+1084,Nivea Men Active Clean with Active Charcoal Shower Gel for Body Face & Hair,199.00,191.00,4.00,250,250,5,0
+1085,Nivea Men Deodorant Fresh Active 48h Long lasting Freshness,225.00,169.00,24.00,150,150,6,0
+1086,"Nivea Soft Light Moisturizer for Face Hand & Body Non-Sticky Cream with Vitamin E & Jojoba Oil ",185.00,157.00,15.00,100,100,3,0
+1087,Nivea Soft Light Moisturizer for Face Hand & Body Non-Sticky Cream with Vitamin E & Jojoba Oil,310.00,263.00,15.00,200,200,6,0
+1088,Nivea Soft Light Moisturizer for Face Hand & Body Non-Sticky Cream with Vitamin E & Jojoba Oil,399.00,319.00,20.00,300,300,3,0
+1089,Nivea Soft Light Moisturizing Cream,185.00,157.00,15.00,100,100,6,0
+1090,Nivea Soft Moisturizing Cream,310.00,272.00,12.00,200,200,1,0
+1091,Nivea Women Deodorant Fresh Natural Long Lasting Freshness & 48h Protection,199.00,159.00,20.00,150,150,2,0
+1092,Nupur Heena Mehandi,199.00,199.00,0.00,500,500,6,0
+1093,Nycil Germ Expert Cool Herbal Talc,130.00,119.00,8.00,150,200,1,0
+1094,Odomos lotion - Mosquito Repellent,90.00,82.00,8.00,120,120,6,0
+1095,Odomos Mosquito Repellent Cream,25.00,25.00,0.00,23,25,1,0
+1096,"Odomos Mosquito Repellent Cream ",50.00,46.00,8.00,50,50,6,0
+1097,Odomos Mosquito Repellent Spray,90.00,82.00,8.00,100,100,0,1
+1098,Odonil Air Fresher Buy 3 Get 1 Free,225.00,213.00,5.00,300,300,3,0
+1099,Odonil Air Freshner Lavender Meadows,75.00,71.00,5.00,75,75,4,0
+1100,Odonil Room Air Freshener Spray - Lavender Mist,150.00,132.00,12.00,137,137,1,0
+1101,Odonil Room Air Freshener Spray Lavender Mist,149.00,141.00,5.00,240,240,4,0
+1102,Odonil Room Spray Air Freshener Citrus Fres,150.00,132.00,12.00,137,137,4,0
+1103,Odonil Zipper Blissful Citrus,55.00,55.00,0.00,10,10,1,0
+1104,Old Spice After Shave Lotion Musk,215.00,200.00,6.00,100,100,3,0
+1105,Old Spice Lime Lather Shaving Cream,75.00,75.00,0.00,70,70,6,0
+1106,Old Spice Original After Shave Lotion,250.00,250.00,0.00,150,150,1,0
+1107,Old Spice Original Lather Shaving Cream,75.00,68.00,9.00,70,70,6,0
+1108,Oleev Active Oil (Pouch),265.00,239.00,9.00,1000,1,6,0
+1109,"Oleev Smart Oil Fortified with VIT A, D, E & K (Pouch)",215.00,194.00,9.00,1000,1,4,0
+1110,"Om Bhakti - Pancha Deepa Oil ",199.00,179.00,10.00,1000,1,6,0
+1111,Om Bhakti Camphor Big,119.00,107.00,10.00,40,40,6,0
+1112,Om Bhakti Camphor Small,79.00,71.00,10.00,25,25,6,0
+1113,"Om Bhakti Cow Dung Cakes ",16.00,16.00,0.00,290,5,6,0
+1114,Om Bhakti Gangajal Packed At Gangotri,30.00,29.00,3.00,220,220,6,0
+1115,"Om Bhakti Haldi ",12.00,12.00,0.00,15,15,4,0
+1116,"Om Bhakti Kumkum ",12.00,12.00,0.00,15,15,6,0
+1117,"Om Bhakti Wick for Diya - Cotton Flower Batti ",19.00,19.00,0.00,60,60,4,0
+1118,"Om Bhakti Wick for Diya - Cotton Long Batti ",19.00,19.00,0.00,50,50,4,0
+1119,"Om Bhakti Wick for Diya - Cotton Long Batti ",20.00,20.00,0.00,75,75,6,0
+1120,"Om Bhakti Wick for Diya - Ghee Cotton Wicks Big ",189.00,170.00,10.00,30,30,6,0
+1121,"Om Bhakti Wick for Diya - Ghee Cotton Wicks Small ",139.00,125.00,10.00,30,30,6,0
+1122,"Om Bhakti Wick for Diya - Vanaspati Ghee Cotton Wicks Small ",69.00,61.00,11.00,30,30,6,0
+1123,On1y Black Salt Grinder,99.00,99.00,0.00,100,100,6,0
+1124,On1y Mixed Herbs,99.00,99.00,0.00,14,14,6,0
+1125,On1y Pasta Seasoning,99.00,99.00,0.00,30,30,6,0
+1126,On1y Pepper Grinder,159.00,144.00,9.00,50,50,1,0
+1127,On1y Pizza Seasoning,99.00,99.00,0.00,28,28,6,0
+1128,On1y Salad Seasoning Grinder,139.00,139.00,0.00,45,45,6,0
+1129,On1y Sea Salt Grinder,89.00,89.00,0.00,100,100,6,0
+1130,Onion,25.00,21.00,16.00,1000,1,3,0
+1131,Onion,68.00,57.00,16.00,3000,3,3,0
+1132,Open Secret Assorted Story Box,105.00,81.00,22.00,75,75,4,0
+1133,Open Secret Choco Almond Story Box,105.00,81.00,22.00,75,75,0,1
+1134,Open Secret Choco Almond Tiffin Pack,35.00,27.00,22.00,25,25,3,0
+1135,Open Secret Peanut Butter Story Box,105.00,81.00,22.00,75,75,6,0
+1136,Open Secret White Choco Story Box,105.00,81.00,22.00,75,75,6,0
+1137,Open Secret White Choco Tiffin Pack,35.00,27.00,22.00,25,25,1,0
+1138,Oral-B Charcoal Cross Cross Extra Soft Toothbrush (Buy 2 Get 1 Free),180.00,180.00,0.00,174,3,1,0
+1139,Oral-B Charcoal Deep Clean Stain Removal Toothbrush Medium,99.00,99.00,0.00,232,4,1,0
+1140,Oral-B Charcoal Deep Clean Stain Removal Toothbrush Soft,99.00,99.00,0.00,232,4,3,0
+1141,Oral-B Criss Cross Medium Toothbrush (Buy 2 Get 2 Free),160.00,160.00,0.00,232,4,5,0
+1142,"Oral-B Extra Soft Bristles Sensitive ",98.00,98.00,0.00,232,4,4,0
+1143,Orange,54.00,45.00,16.00,116,2,3,0
+1144,Orange Nagpur,82.00,69.00,15.00,232,4,3,0
+1145,Organic India Apple Cider Vinegar,595.00,536.00,9.00,500,500,2,0
+1146,Organic India Brahmi Bottle,205.00,164.00,20.00,60,60,1,0
+1147,Organic India Organic Chyawanprash,495.00,396.00,20.00,500,500,6,0
+1148,Organic India Sugar Balance 60 Capsules Bottle,225.00,225.00,0.00,60,60,6,0
+1149,Organic India Wheat Grass,395.00,316.00,20.00,100,100,4,0
+1150,Origami Aloe Vera Wipes,75.00,65.00,13.00,25,25,4,0
+1151,Origami Cups Plain 100 units,155.00,132.00,14.00,100,100,5,0
+1152,Origami Disposable Spoons,80.00,72.00,10.00,1160,20,3,0
+1153,"Origami Good Karma Paper Serviettes ",80.00,72.00,10.00,50,50,6,0
+1154,Origami Good Karma Toilet Roll,275.00,234.00,14.00,232,1,6,0
+1155,Origami Kitchen Towels 2 In 1 Quilted 2ply,140.00,126.00,10.00,116,2,6,0
+1156,Origami Kitchen Towels 4 in 1 60 Pulls 2 Ply,265.00,265.00,0.00,58,1,6,0
+1157,Origami Luxuria Kitchen Towel 300 Pulls Single,320.00,320.00,0.00,58,1,2,0
+1158,Origami Non-Woven Kitchen Towel,190.00,162.00,14.00,80,80,4,0
+1159,Origami Paper Party Plates,240.00,240.00,0.00,580,50,6,0
+1160,Origami Paper Plates,240.00,204.00,15.00,50,50,5,0
+1161,Origami Plates Plain,250.00,225.00,10.00,100,100,0,1
+1162,Origami So Soft Tissue Roll 3 Ply,390.00,347.00,11.00,696,12,6,0
+1163,Origami So Soft Tissue Roll Single - 340 Pulls 3 Ply,80.00,80.00,0.00,58,1,1,0
+1164,Orion Choco Pie - Chocolate Coated Soft Biscuit,150.00,112.00,25.00,336,336,2,0
+1165,Oxi Green Dish Wash Liquid - Lemon,105.00,98.00,6.00,500,500,6,0
+1166,"Oxi Green Floor Cleaner - Citrus ",179.00,161.00,10.00,1000,1,6,0
+1167,Oxi Green Floor Cleaner - Floral,179.00,161.00,10.00,1000,1,6,0
+1168,Oxi Green Max Force Green Concentrate,107.00,96.00,10.00,500,500,3,0
+1169,"Oxi Green Phenyl - Pine ",82.00,74.00,9.00,1000,1,6,0
+1170,Oxi Green Phenyl Concentrate,200.00,180.00,10.00,1000,1,6,0
+1171,Oxylife Natural Radiance 5 Creme Bleach - With Active Oxygen,82.00,74.00,9.00,27,27,0,1
+1172,Palmolive Aroma Absolute Relax Shower Gel,199.00,159.00,20.00,250,250,2,0
+1173,Palmolive Black Orchid And Milk Liquid Hand Wash,99.00,89.00,10.00,250,250,6,0
+1174,Palmolive Feel The Massage Shower Gel,249.00,199.00,20.00,250,250,6,0
+1175,Palmolive Naturals Sea Minerals Liquid Hand Wash,99.00,89.00,10.00,250,250,6,0
+1176,Pampers Active Baby Diapers New Born Extra Small,360.00,324.00,10.00,24,24,6,0
+1177,"Pampers Active Baby Diapers New Born Extra Small ",1099.00,849.00,22.00,72,72,3,0
+1178,Pampers All Round Protection Pants - Medium,699.00,575.00,17.00,50,50,6,0
+1179,Pampers Pants - Large,1549.00,849.00,45.00,82,82,3,0
+1180,Pampers Pants - Medium,699.00,549.00,21.00,50,50,1,0
+1181,Pampers Premium Care New Baby Pants,320.00,320.00,0.00,24,24,4,0
+1182,Pampers Premium Care Pants - Large,1099.00,899.00,18.00,44,44,2,0
+1183,Pampers Premium Care Pants - Medium,1099.00,899.00,18.00,54,54,6,0
+1184,Pantai Chilli Garlic Sauce,275.00,234.00,14.00,200,200,6,0
+1185,Pantai Coconut Cream,150.00,143.00,4.00,400,400,4,0
+1186,Pantai Coconut Milk,150.00,150.00,0.00,400,400,4,0
+1187,Pantai Dark Soy Sauce,275.00,234.00,14.00,200,200,6,0
+1188,Pantai Fish Sauce,275.00,234.00,14.00,200,200,6,0
+1189,Pantai Green Curry Paste,60.00,56.00,6.00,50,50,6,0
+1190,Pantai Green Curry Paste,150.00,128.00,14.00,114,114,5,0
+1191,Pantai Hot Chilli Sauce,275.00,234.00,14.00,200,200,6,0
+1192,Pantai Light Soy Sauce,275.00,234.00,14.00,200,200,5,0
+1193,Pantai Oyster Sauce,275.00,234.00,14.00,200,200,4,0
+1194,Pantai Pad Thai Sauce (Non-Veg),325.00,293.00,9.00,200,200,5,0
+1195,Pantai Red Curry Paste,60.00,60.00,0.00,50,50,4,0
+1196,Pantai Red Curry Paste,150.00,128.00,14.00,114,114,3,0
+1197,Pantai Spring Roll Sauce,275.00,245.00,10.00,200,200,6,0
+1198,Pantai Sriracha Green Chilli Sauce,225.00,191.00,15.00,200,200,6,0
+1199,Pantai Sriracha Red Chilli Sauce,225.00,191.00,15.00,200,200,6,0
+1200,Pantai Sriracha Yellow Chilli Sauce,225.00,191.00,15.00,200,200,6,0
+1201,Pantai Sweet Chilli Sauce,275.00,234.00,14.00,200,200,6,0
+1202,Pantai Teriyaki Sauce with Garlic,325.00,276.00,15.00,200,200,6,0
+1203,Pantene Adv Hairfall Solution Conditioner Silky Smooth,190.00,190.00,0.00,200,200,5,0
+1204,Pantene Advanced Control Hair Fall Solution Shampoo,120.00,112.00,6.00,180,180,5,0
+1205,Pantene Advanced Hair Fall Solution Shampoo - Total Damage Care,120.00,120.00,0.00,180,180,5,0
+1206,Pantene Advanced Hair Fall Solution Shampoo - Total Damage Care,264.00,264.00,0.00,340,340,6,0
+1207,Pantene Advanced Hair Fall Solution Silky Smooth Care Shampoo,120.00,112.00,6.00,180,180,6,0
+1208,Pantene Hair Fall Control Shampoo,240.00,221.00,7.00,340,340,2,0
+1209,Pantene Hairfall Control Conditioner,190.00,178.00,6.00,200,200,6,0
+1210,Pantene Silky Smooth Care Shampoo,225.00,210.00,6.00,340,340,3,0
+1211,Pantene Total Damage Care Shampoo,120.00,120.00,0.00,180,180,6,0
+1212,Papaya,54.00,45.00,16.00,58,1,3,0
+1213,Papaya Cut,46.00,39.00,15.00,200,200,3,0
+1214,Parachute 100% Pure Coconut Oil,123.00,123.00,0.00,300,300,0,1
+1215,Parachute Advansed Gold Coconut Hair Oil,215.00,194.00,9.00,400,400,0,1
+1216,Parachute Jasmine Hair Oil,82.00,74.00,9.00,190,190,6,0
+1217,"Parachute Oil ",40.00,37.00,7.00,100,100,3,0
+1218,"Park Avenue Beer Shampoo ",155.00,140.00,9.00,180,180,4,0
+1219,Parle Fab Bourbon,30.00,30.00,0.00,150,150,3,0
+1220,"Parle Fab! Jam-In Cream Filled ",35.00,34.00,2.00,150,150,0,1
+1221,Parle Fab!o Vanilla Creme Sandwich Biscuit,30.00,29.00,3.00,120,120,6,0
+1222,Parle Hide & Seek Choco Rolls,30.00,30.00,0.00,75,75,1,0
+1223,Parle Hide & Seek Choco Rolls,50.00,49.00,2.00,120,120,4,0
+1224,Parle Hide & Seek Choco Rolls,60.00,60.00,0.00,120,120,1,0
+1225,Parle Hide & Seek Cookies With Added Almonds,30.00,29.00,3.00,100,100,1,0
+1226,Parle Milano Mixed Berries Cookies,35.00,34.00,2.00,75,75,3,0
+1227,Parle Monaco Classic Salty Biscuits,70.00,70.00,0.00,400,400,4,0
+1228,Parle Monaco Jeffs Zeera Biscuit,60.00,54.00,10.00,200,200,4,0
+1229,"Parle Monaco Sixer Salted Biscuits ",60.00,54.00,10.00,200,200,0,1
+1230,Parle Rusk Elaichi,48.00,47.00,2.00,300,300,6,0
+1231,Parsley,17.00,14.00,17.00,100,100,3,0
+1232,Patanjali Atta Doodh Rusk,40.00,40.00,0.00,300,300,0,1
+1233,Patanjali Cow's Ghee,565.00,565.00,0.00,1000,1,0,1
+1234,Patanjali Hing Goli,65.00,58.00,10.00,100,100,4,0
+1235,Patanjali Kesh Kanti Aloe Vera Hair Cleanser,85.00,85.00,0.00,200,200,5,0
+1236,Patanjali Kesh Kanti Anti Dandruff Hair Cleanser,110.00,110.00,0.00,200,200,6,0
+1237,Patanjali Kesh Kanti Natural Hair Cleanser,75.00,68.00,9.00,200,200,4,0
+1238,Patanjali Kesh Kanti Reetha Hair Cleanser,85.00,85.00,0.00,200,200,5,0
+1239,Patanjali Kesh Kanti Shikakai Hair Cleanser,95.00,95.00,0.00,200,200,4,0
+1240,Patanjali Pure Honey,95.00,95.00,0.00,250,250,0,1
+1241,Patanjali Saundarya Aloe Vera Gel,90.00,90.00,0.00,150,150,5,0
+1242,Pear Green Imported,82.00,69.00,15.00,116,2,3,0
+1243,Pears Pure & Gentle Glycerin Bath Soap,75.00,75.00,0.00,125,125,6,0
+1244,"Pears Pure & Gentle Value Pack Of 4 Bathing Soap ",125.00,125.00,0.00,75,75,6,0
+1245,Pears Pure And Gentle Value Pack Of 3 Bathing Soap,199.00,186.00,6.00,375,375,5,0
+1246,Pediasure Premium Chocolate Powdered Health Drink,610.00,610.00,0.00,400,400,2,0
+1247,"Pedigree Dentastix  Dog Treat Oral Care for Adult Medium Breed ",175.00,140.00,20.00,180,180,6,0
+1248,Pedigree Dog Food Adult Chicken & Veg,660.00,594.00,10.00,3000,3,1,0
+1249,Pedigree Dog Food Adult Meat & Rice,660.00,608.00,7.00,3000,3,2,0
+1250,Pedigree Meat Jerky Adult Dog Treat Barbecued Chicken,140.00,112.00,20.00,80,80,6,0
+1251,"Pedigree Puppy Chicken Chunks in Gravy ",35.00,34.00,2.00,70,70,0,1
+1252,Pedigree Puppy Dry Dog Food Food Chicken & Milk,290.00,232.00,20.00,1200,1200,6,0
+1253,Pedigree Puppy Dry Dog Food Food Chicken & Milk,690.00,648.00,6.00,3000,3,2,0
+1254,Philips EyePro 10.5W Light Bulb,220.00,198.00,10.00,58,1,6,0
+1255,Philips Stellar Bright 16W Light Bulb,390.00,324.00,16.00,58,1,6,0
+1256,Pillsbury Atta With Multigrains Wheat Grains,295.00,245.00,16.00,5000,5,6,0
+1257,Pillsbury Atta/Godihittu - Chakki Fresh,102.00,94.00,7.00,2000,2,4,0
+1258,Pillsbury Atta/Godihittu - Chakki Fresh,275.00,275.00,0.00,5000,5,6,0
+1259,Pillsbury Chakki Fresh Atta,52.00,52.00,0.00,1000,1,4,0
+1260,Pillsbury Chakki Fresh Atta,450.00,375.00,16.00,10000,10,6,0
+1261,Pillsbury Choco Chip Pancake Mix,99.00,94.00,5.00,165,165,6,0
+1262,Pillsbury Cooker Cake Mix - Choco,100.00,89.00,11.00,159,159,6,0
+1263,Pillsbury Multi Grain Atta,60.00,56.00,6.00,1000,1,3,0
+1264,Pillsbury Oven Cake Mix - Rich Chocolate,165.00,147.00,10.00,285,285,5,0
+1265,Pillsbury Oven Cake Mix - Vanilla,175.00,156.00,10.00,225,225,6,0
+1266,Pillsbury Pancake Mix - Funfetti,99.00,88.00,11.00,162,162,0,1
+1267,Pillsbury Rich Choco Oven Cake Mix - Egg Free,170.00,159.00,6.00,270,270,6,0
+1268,Pillsbury Vanilla Custard Powder,37.00,36.00,2.00,100,100,6,0
+1269,Pineapple,94.00,79.00,15.00,58,1,3,0
+1270,Pineapple Slice,89.00,75.00,15.00,200,200,3,0
+1271,"Pomegranate ",106.00,89.00,16.00,116,2,3,0
+1272,Pomegranate Peeled,58.00,49.00,15.00,100,100,2,0
+1273,Pond's Light Moisturiser,309.00,278.00,10.00,250,250,6,0
+1274,Popular Essentials Ajwain Whole,25.00,25.00,0.00,50,50,4,0
+1275,Popular Essentials Ajwain Whole,50.00,44.00,12.00,100,100,2,0
+1276,Popular Essentials Anjeer,190.00,169.00,11.00,100,100,4,0
+1277,Popular Essentials Bajra Whole,65.00,56.00,13.00,1000,1,6,0
+1278,Popular Essentials Bansi Sooji,35.00,34.00,2.00,500,500,3,0
+1279,Popular Essentials Black Brown Chana (Un-Polished),55.00,50.00,9.00,500,500,0,1
+1280,"Popular Essentials Black Cardamom/Elaichi ",100.00,90.00,10.00,50,50,6,0
+1281,Popular Essentials Black Masoor Whole (Un-Polished),65.00,58.00,10.00,500,500,3,0
+1282,Popular Essentials Black Pepper,100.00,90.00,10.00,100,100,5,0
+1283,Popular Essentials Black Raisins Seedless,60.00,54.00,10.00,100,100,0,1
+1284,Popular Essentials Black Til,50.00,47.00,6.00,100,100,4,0
+1285,Popular Essentials Black Urad Split,80.00,72.00,10.00,500,500,4,0
+1286,Popular Essentials Broken Wheat/Daliya,35.00,34.00,2.00,500,500,6,0
+1287,Popular Essentials Brown Sugar,40.00,40.00,0.00,500,500,0,1
+1288,Popular Essentials Buckwheat Flour (Kuttu Atta),125.00,113.00,9.00,500,500,0,1
+1289,Popular Essentials Byadagi Chilli Stemless,80.00,80.00,0.00,100,100,6,0
+1290,Popular Essentials Californian Almond,350.00,251.00,28.00,250,250,6,0
+1291,Popular Essentials Californian Almond,695.00,470.00,32.00,500,500,6,0
+1292,Popular Essentials Cashew Split,325.00,283.00,12.00,250,250,6,0
+1293,Popular Essentials Chana Dal (Un-Polished),60.00,54.00,10.00,500,500,6,0
+1294,Popular Essentials Chia Seeds,50.00,49.00,2.00,100,100,0,1
+1295,Popular Essentials Chiroti Sooji,35.00,34.00,2.00,500,500,6,0
+1296,Popular Essentials Cinnamon Whole (Dalchini),35.00,33.00,5.00,25,25,6,0
+1297,Popular Essentials Classic Sona Masuri Rice,430.00,387.00,10.00,5000,5,6,0
+1298,Popular Essentials Cloves (Lavang),75.00,62.00,17.00,50,50,6,0
+1299,Popular Essentials Cooking Soda,30.00,27.00,10.00,200,200,6,0
+1300,Popular Essentials Coriander Seeds,15.00,15.00,0.00,50,50,5,0
+1301,Popular Essentials Dessicated Coconut,95.00,86.00,9.00,200,200,6,0
+1302,Popular Essentials Dhania (Coriander Seeds),55.00,46.00,16.00,200,200,4,0
+1303,Popular Essentials Double Beans White,60.00,54.00,10.00,250,250,6,0
+1304,Popular Essentials Dry Dates (Kharak),140.00,118.00,15.00,250,250,6,0
+1305,Popular Essentials Fried Gram (Bengal Gram),70.00,63.00,10.00,500,500,6,0
+1306,Popular Essentials Green Cardamom (Elaichi),200.00,198.00,1.00,50,50,6,0
+1307,Popular Essentials Green Moong Chilka/Chilka (Un-Polished),85.00,79.00,7.00,500,500,5,0
+1308,Popular Essentials Green Moong Whole,90.00,75.00,16.00,500,500,3,0
+1309,Popular Essentials Green Peas (Un-Polished),120.00,108.00,10.00,500,500,5,0
+1310,Popular Essentials Guntur Chilli Stemless,40.00,39.00,2.00,100,100,2,0
+1311,Popular Essentials HMT Kolam Steam,75.00,75.00,0.00,1000,1,3,0
+1312,Popular Essentials HMT Kolam Steam,370.00,333.00,10.00,5000,5,6,0
+1313,Popular Essentials Horse Gram,40.00,36.00,10.00,500,500,4,0
+1314,Popular Essentials Idli Rice,60.00,54.00,10.00,1000,1,4,0
+1315,"Popular Essentials Idli Sooji ",30.00,28.00,6.00,500,500,6,0
+1316,Popular Essentials Jeera/Cumin Seeds,40.00,38.00,5.00,100,100,3,0
+1317,Popular Essentials Jowa Flour,50.00,49.00,2.00,500,500,5,0
+1318,Popular Essentials Kabuli Chana Regular,85.00,77.00,9.00,500,500,6,0
+1319,Popular Essentials Kashmiri Red Rajma,95.00,89.00,6.00,500,500,4,0
+1320,Popular Essentials Mace/Javitri,90.00,81.00,10.00,20,20,3,0
+1321,Popular Essentials Masoor Dal Split (Un-Polished),70.00,63.00,10.00,500,500,4,0
+1322,Popular Essentials Methi Seeds,25.00,25.00,0.00,100,100,5,0
+1323,"Popular Essentials Misri Dana (Diamond Sugar) ",15.00,15.00,0.00,100,100,4,0
+1324,Popular Essentials Moth Whole,90.00,81.00,10.00,500,500,6,0
+1325,Popular Essentials Mustard Seeds Rai Big,20.00,20.00,0.00,100,100,0,1
+1326,Popular Essentials Mustard Seeds Rai Small,20.00,20.00,0.00,100,100,2,0
+1327,Popular Essentials Mustard Seeds Rai Yellow,25.00,25.00,0.00,100,100,5,0
+1328,Popular Essentials Nylon Til,40.00,39.00,2.00,100,100,6,0
+1329,Popular Essentials Pancharatna Dal,80.00,72.00,10.00,500,500,6,0
+1330,"Popular Essentials Pe Shah Jeera ",60.00,51.00,15.00,50,50,6,0
+1331,Popular Essentials Phool Makhana (Jumbo Size),150.00,128.00,14.00,100,100,0,1
+1332,Popular Essentials Pink Rajma,100.00,90.00,10.00,500,500,6,0
+1333,Popular Essentials Pista Salted (With Shell),470.00,371.00,21.00,250,250,5,0
+1334,Popular Essentials Plain Puffed Rice (Murmura/Muri),18.00,18.00,0.00,100,100,6,0
+1335,Popular Essentials Poppy Seeds (Gasagase),280.00,260.00,7.00,100,100,6,0
+1336,Popular Essentials Popular Essential Pista Salted (With Shell),190.00,171.00,10.00,100,100,6,0
+1337,Popular Essentials Premium Jeera Rice,140.00,140.00,0.00,1000,1,5,0
+1338,Popular Essentials Pumpkin Seeds,90.00,75.00,16.00,100,100,6,0
+1339,Popular Essentials Pure Jaggery,50.00,49.00,2.00,450,450,6,0
+1340,Popular Essentials Red Cherry/Gundu Chilli,95.00,95.00,0.00,100,100,6,0
+1341,Popular Essentials Red Poha,45.00,43.00,4.00,500,500,6,0
+1342,Popular Essentials Red Rajma,90.00,81.00,10.00,500,500,6,0
+1343,Popular Essentials Refined Sugar,60.00,60.00,0.00,1000,1,6,0
+1344,Popular Essentials Refined Sugar,295.00,265.00,10.00,5000,5,6,0
+1345,Popular Essentials Regular White Lobia,70.00,63.00,10.00,500,500,6,0
+1346,Popular Essentials Rice Flour,60.00,60.00,0.00,1000,1,3,0
+1347,Popular Essentials Rozana Sona Masuri Raw Rice,350.00,312.00,10.00,5000,5,5,0
+1348,Popular Essentials Sabja/Basil Seeds,60.00,51.00,15.00,100,100,0,1
+1349,Popular Essentials Sabudana,60.00,54.00,10.00,500,500,0,1
+1350,"Popular Essentials Salted Murmure ",70.00,57.00,18.00,400,400,6,0
+1351,Popular Essentials Samba Broken Wheat,100.00,89.00,11.00,500,500,6,0
+1352,Popular Essentials Sattu Atta,90.00,79.00,12.00,500,500,3,0
+1353,Popular Essentials Saunf/Fennel Seeds,45.00,44.00,2.00,100,100,6,0
+1354,Popular Essentials Sona Masouri Raw Rice,75.00,75.00,0.00,1000,1,0,1
+1355,Popular Essentials Sona Masouri Steam Rice,65.00,59.00,9.00,1000,1,6,0
+1356,"Popular Essentials Soya Beans ",80.00,75.00,6.00,500,500,6,0
+1357,Popular Essentials Star Anise,70.00,63.00,10.00,25,25,5,0
+1358,Popular Essentials Sunflower Seeds,25.00,25.00,0.00,50,50,6,0
+1359,Popular Essentials Tamarind,150.00,128.00,14.00,500,500,6,0
+1360,Popular Essentials Toor Dal (Un-Polished),80.00,74.00,7.00,500,500,0,1
+1361,Popular Essentials Toor Dal (Un-Polished),160.00,149.00,6.00,1000,1,4,0
+1362,Popular Essentials Urad Dal Split (Un-Polished),85.00,77.00,9.00,500,500,5,0
+1363,Popular Essentials Urad Gola Black (Un-Polished),80.00,72.00,10.00,500,500,6,0
+1364,Popular Essentials Urad Gola White(Un-Polished),90.00,81.00,10.00,500,500,6,0
+1365,Popular Essentials White Peas (Un-Polished),80.00,72.00,10.00,500,500,5,0
+1366,Popular Essentials White Til,40.00,38.00,5.00,100,100,1,0
+1367,Potato,35.00,29.00,17.00,1000,1,3,0
+1368,Potato,100.00,84.00,16.00,3000,3,3,0
+1369,Praakritik Natural Desi Gir Cow A2 Ghee,1450.00,1305.00,10.00,540,540,6,0
+1370,Praakritik Organic Basmati Rice,170.00,170.00,0.00,500,500,5,0
+1371,Praakritik Organic Besan,170.00,159.00,6.00,500,500,6,0
+1372,Praakritik Organic Chilka Moong Dal,120.00,108.00,10.00,500,500,6,0
+1373,Praakritik Organic Extra Virgin Coconut Oil,150.00,134.00,10.00,100,100,5,0
+1374,Praakritik Organic Garlic Powder,110.00,108.00,1.00,100,100,5,0
+1375,Praakritik Organic Ginger Powder,139.00,125.00,10.00,100,100,6,0
+1376,Praakritik Organic Indrayani Rice,70.00,70.00,0.00,500,500,6,0
+1377,Praakritik Organic Jaggery,160.00,150.00,6.00,900,900,6,0
+1378,Praakritik Organic Jowar Atta,110.00,103.00,6.00,500,500,6,0
+1379,Praakritik Organic Jumbo Rolled Oats,190.00,169.00,11.00,500,500,6,0
+1380,Praakritik Organic Kapli Wheat Atta,165.00,147.00,10.00,1000,1,6,0
+1381,Praakritik Organic Masoor Dal,130.00,116.00,10.00,500,500,6,0
+1382,Praakritik Organic Natural Rock Salt,60.00,56.00,6.00,500,500,3,0
+1383,Praakritik Organic Natural Wild Forest Honey,160.00,150.00,6.00,200,200,4,0
+1384,Praakritik Organic Poha,120.00,112.00,6.00,500,500,5,0
+1385,Praakritik Organic Raw Sugar,90.00,84.00,6.00,500,500,6,0
+1386,Praakritik Organic Singhara Atta,240.00,225.00,6.00,500,500,4,0
+1387,Praakritik Organic Tuvar Dal,140.00,140.00,0.00,500,500,6,0
+1388,Praakritik Organic Yellow Moon Dal,135.00,135.00,0.00,500,500,6,0
+1389,Praakritik Orrganic Cold Pressed Sesame Oil,130.00,117.00,10.00,100,100,5,0
+1390,Prabhat Malai Paneer Pouch,80.00,80.00,0.00,200,200,0,1
+1391,Prasuma Momos -  Cheesy Spicy Veg,295.00,295.00,0.00,24,24,6,0
+1392,Prasuma Vegetable Momos,150.00,150.00,0.00,580,10,5,0
+1393,Prasuma Vegetable Momos,270.00,270.00,0.00,24,24,5,0
+1394,President Butter - Salted,54.00,54.00,0.00,100,100,6,0
+1395,Pril Bar Tub,55.00,55.00,0.00,500,500,1,0
+1396,Pril Perfect Lime Dishwash Liquid,190.00,175.00,7.00,750,750,4,0
+1397,Pril Power Of Active Boosters,102.00,102.00,0.00,400,400,1,0
+1398,Pro Nature Organic Sonamasoori Brown Rice,102.00,94.00,7.00,1000,1,0,1
+1399,Pumpkin Cut,30.00,25.00,16.00,200,200,3,0
+1400,Puro Healthy Salt Crystal,135.00,125.00,7.00,1000,1,6,0
+1401,Quaker Oats,79.00,79.00,0.00,400,400,2,0
+1402,Quaker Oats,199.00,184.00,7.00,1000,1,6,0
+1403,Quaker Oats Breakfast Cereals - With Flavour Mix Nutritious Rich Source Of Energy,49.00,45.00,8.00,200,200,6,0
+1404,Quaker Oats Pouch,276.00,248.00,10.00,1500,1,6,0
+1405,Radish White,23.00,19.00,17.00,500,500,6,0
+1406,Raw Banana,20.00,17.00,15.00,500,500,6,0
+1407,Remia Mayonnaise,230.00,230.00,0.00,241,241,6,0
+1408,Remia Salad Caesar Dressing,250.00,250.00,0.00,250,250,6,0
+1409,"Remia Salad Italian Dressing ",230.00,230.00,0.00,250,250,6,0
+1410,Revive Revive Liquid,71.00,71.00,0.00,200,200,6,0
+1411,Ridge Gourd,30.00,25.00,16.00,500,500,3,0
+1412,Rin Detergent Bar,10.00,10.00,0.00,140,140,0,1
+1413,Rin Detergent Powder,86.00,84.00,2.00,1000,1,0,1
+1414,Rin Fabric Whitener Detergent,69.00,62.00,10.00,500,500,0,1
+1415,Robin Dazzling Liquid Blue After Wash,74.00,70.00,5.00,200,200,6,0
+1416,RRO Burrata Cheese,250.00,125.00,50.00,200,200,4,0
+1417,RRO Cheddar Block Cheese,295.00,147.00,50.00,200,200,6,0
+1418,RRO Fresh Ricotta,275.00,137.00,50.00,200,200,6,0
+1419,RRO Goat Milk Fetta Cheee,345.00,237.00,31.00,100,100,6,0
+1420,RRO Mascarpone Cheese,355.00,177.00,50.00,200,200,6,0
+1421,RRO Mozzarella Block Cheese,295.00,147.00,50.00,200,200,0,1
+1422,RRO Mozzarella Pizza Cheese,275.00,137.00,50.00,200,200,6,0
+1423,RRO Primio Refined Groundnut (Jar),490.00,436.00,11.00,2000,2,6,0
+1424,RRO Primio Refined Groundnut Oil Pet Bottle,255.00,239.00,6.00,1000,1,2,0
+1425,RRO Sour Cream,275.00,137.00,50.00,200,200,4,0
+1426,RRO Til Dil Premium Til Oil Bottle,173.00,162.00,6.00,500,500,6,0
+1427,RRO Til Dil Premium Til Oil Bottle,330.00,294.00,10.00,1000,1,5,0
+1428,Safal Frozen - Mixed Vegetables,110.00,105.00,4.00,1000,1,2,0
+1429,Safal Frozen - Sweet Corn,160.00,152.00,5.00,1000,1,0,1
+1430,Safal Frozen Corn,41.00,39.00,4.00,200,200,0,1
+1431,Safal Frozen Mixed Vegetables,60.00,57.00,5.00,500,500,0,1
+1432,Saffola 100% Pure Honey,475.00,437.00,8.00,1000,750,2,0
+1433,Saffola Active Oil,210.00,210.00,0.00,1000,1,6,0
+1434,Saffola Everyday Peppy Tomato Masala Oats,195.00,171.00,12.00,500,500,6,0
+1435,Saffola Gold (Jar),1240.00,1240.00,0.00,5000,5,6,0
+1436,Saffola Gold Oil (Pouch),215.00,215.00,0.00,1000,1,6,0
+1437,Saffola Gold Refined Cooking Oil (Jar),485.00,449.00,7.00,2000,2,6,0
+1438,Saffola Oats 100 % Natural,15.00,15.00,0.00,38,38,0,1
+1439,Saffola Soya Chunks Mealmaker,50.00,50.00,0.00,200,200,2,0
+1440,Saffola Veggie Twist Masala Oats,15.00,15.00,0.00,38,38,6,0
+1441,Saffola Veggie Twist Masala Oats,195.00,171.00,12.00,500,500,2,0
+1442,"Saffola Yummy Masala Noodles ",20.00,20.00,0.00,46,46,2,0
+1443,Santoor Almond Soft With Sandal & Almond Milk,180.00,180.00,0.00,625,625,2,0
+1444,Santoor Total Skin Care Soap With Sandal & Turmeric,180.00,180.00,0.00,600,600,6,0
+1445,Sapota,30.00,25.00,16.00,348,6,3,0
+1446,Satyam Chilli  Bedgi,82.00,73.00,10.00,100,100,5,0
+1447,Satyam Khobra,113.00,101.00,10.00,200,200,5,0
+1448,Satyam Makhana,208.00,208.00,0.00,100,100,6,0
+1449,Satyam Nighties Spices  Chilli Bore,89.00,80.00,10.00,100,100,6,0
+1450,Satyam Nighties Spices  Chilli Kashmiri,102.00,95.00,6.00,100,100,6,0
+1451,Satyam Nighties Spices  Chilli Pandi,56.00,52.00,7.00,100,100,5,0
+1452,Satyam Poha Jada,35.00,32.00,8.00,500,500,0,1
+1453,Satyam Puffed Rice Kurmura (A),43.00,43.00,0.00,200,200,6,0
+1454,Satyam Puffed Rice Kurmura (R),23.00,23.00,0.00,200,200,6,0
+1455,Satyam Pulses Masur Dal,87.00,81.00,6.00,500,500,6,0
+1456,"Satyam Singdana ",119.00,111.00,6.00,500,500,0,1
+1457,Satyam Thin Poha Patla,38.00,35.00,7.00,500,500,0,1
+1458,Savlon Clothes Disinfectant & Refreshing Spray Fresh Breeze,175.00,157.00,10.00,230,230,6,0
+1459,Savlon Germ Protection Wipes,189.00,170.00,10.00,72,72,6,0
+1460,Savlon Herbal Sensitive Liquid Handwash Refill Pouch,115.00,110.00,4.00,750,500,6,0
+1461,Savlon Moisture Shield Germ Protection Handwash Refill (Buy 1 Get 1 Free),189.00,189.00,0.00,1500,1500,6,0
+1462,Savlon Moisture Shield Hand Wash,69.00,69.00,0.00,200,200,5,0
+1463,Savlon Moisture Shield Hand Wash,99.00,95.00,4.00,750,750,6,0
+1464,Savlon Surface Disinfectant Spray,165.00,148.00,10.00,170,170,6,0
+1465,Scalpe Pro Anti dandruff Shampoo 100ml,185.00,185.00,0.00,100,100,2,0
+1466,Scotch BOPP Packaging Tape,80.00,68.00,15.00,58,1,0,1
+1467,Scotch Brite Kitchen Sink Brush,135.00,122.00,9.00,58,1,5,0
+1468,Scotch Brite Multi-Purpose Sponge Wipes,700.00,581.00,17.00,580,10,6,0
+1469,Scotch Brite Power Scrub Pad,50.00,49.00,2.00,58,1,6,0
+1470,Scotch Brite Scrub Pad,75.00,68.00,9.00,290,5,6,0
+1471,Scotch Brite Silver Sparks Scrub Pad,90.00,81.00,10.00,348,3,6,0
+1472,Scotch Brite Sponge Wipe,330.00,297.00,10.00,290,5,6,0
+1473,Scotch Brite Sponge Wipes,200.00,200.00,0.00,174,3,2,0
+1474,Scotch Brite Tough Scrubber Brush,150.00,140.00,6.00,58,1,6,0
+1475,Scotch Magic Tape,115.00,98.00,14.00,58,1,6,0
+1476,ScotchBrite Premium Kitchen Towels,150.00,123.00,18.00,174,1,3,0
+1477,Scotch-Brite Scrub Sponge Ideal For Dishwash Liquid,65.00,59.00,9.00,116,2,0,1
+1478,Sebamed Anti - Dandruff Shampoo,600.00,540.00,10.00,200,200,2,0
+1479,Sebamed Cleansing Bar,99.00,89.00,10.00,100,100,4,0
+1480,Sensodyne Sensitive Fresh Gel Toothpaste,115.00,106.00,7.00,75,75,0,1
+1481,Set Wet Deodrant Charm Avatar,199.00,199.00,0.00,150,150,1,0
+1482,Set Wet Style Vertical Hold Hair Gel,50.00,45.00,10.00,50,50,4,0
+1483,Set Wet Swag Avatar Deodorant & Body Spray Perfume For Men,199.00,199.00,0.00,150,150,1,0
+1484,Shubh kart - Nirmal 5 in 1 Agarbatti Zipper - 150g,65.00,56.00,13.00,150,150,6,0
+1485,Shubh kart - Nirmal Eco Box Chandan Agarbatti - 100g,65.00,56.00,13.00,100,100,5,0
+1486,Shubh kart - Nirmal Eco Box Sugandhi Mogra Agarbatti - 100g,65.00,56.00,13.00,100,100,6,0
+1487,Shubh kart - Nirmal sugandhi mogra wet dhoop zipper 20 sticks,30.00,28.00,6.00,1160,20,6,0
+1488,Shubh kart - Shubhkart Sambrani Cup Black 12n,80.00,75.00,6.00,696,12,4,0
+1489,Shubh kart - Surabhi Camphor Pouch 50g,95.00,86.00,9.00,50,50,6,0
+1490,Shubh kart - Tejas Twisted Cotton Wicks 1000n,30.00,28.00,6.00,1000,1000,6,0
+1491,Smith & Jones Garlic & Herbs Masala Mix,99.00,99.00,0.00,75,75,6,0
+1492,Smith & Jones Italian Spices Masala Mix,99.00,99.00,0.00,75,75,6,0
+1493,Smith & Jones Masala Noodles,68.00,61.00,10.00,360,360,5,0
+1494,Smith & Jones Masala Noodles,89.00,89.00,0.00,480,480,5,0
+1495,Smith & Jones Mutter Paneer Masala,42.00,42.00,0.00,60,60,6,0
+1496,Smith & Jones Pasta Masala,46.00,46.00,0.00,54,54,6,0
+1497,Smith & Jones Pasta Masala,60.00,54.00,10.00,108,108,5,0
+1498,Smith & Jones Peri Peri Masala,99.00,99.00,0.00,75,75,6,0
+1499,Smith & Jones Pink Pasta Sauce Mix,40.00,40.00,0.00,46,46,4,0
+1500,Smith & Jones Red Pasta Sauce Mix,40.00,40.00,0.00,46,46,6,0
+1501,Smith & Jones Shahi Paneer Masala Mix,44.00,44.00,0.00,60,60,6,0
+1502,Smith & Jones White Pasta Sauce Mix,40.00,40.00,0.00,46,46,3,0
+1503,So Good Almond Milk - Natural Unsweetened,70.00,70.00,0.00,200,200,4,0
+1504,Soulfull Millet Muesli Fruit & Nut Almonds & Real Fruits,299.00,269.00,10.00,400,400,6,0
+1505,Soulfull Ragi Bites Choco Fills,169.00,160.00,5.00,250,250,4,0
+1506,Soulfull Vanilla Fills - Ragi Bites,169.00,160.00,5.00,250,250,6,0
+1507,Spinach,19.00,16.00,15.00,250,250,3,0
+1508,Sponge Gourd,25.00,21.00,16.00,300,300,2,0
+1509,"Spring Onion ",18.00,15.00,16.00,250,250,3,0
+1510,Stayfree Advanced XL Ultra Comfort Sanitary napkins with Wings,175.00,175.00,0.00,812,14,3,0
+1511,Stayfree Dry Max All Night XL Dry Cover Sanitary Pads,340.00,298.00,12.00,28,28,6,0
+1512,Stayfree Dry-Max All Night Ultra-Dry Sanitary Pad,90.00,81.00,10.00,406,7,6,0
+1513,Stayfree Secure Cottony Soft Cover Sanitary Pad (Regular) with Wings,30.00,29.00,3.00,406,7,0,1
+1514,Stayfree Secure Dry Cover Extra Large Sanitary Pad,42.00,41.00,2.00,406,7,0,1
+1515,Stayfree Secure Dry Cover Regular Sanitary Pad With Wings,30.00,29.00,3.00,406,7,6,0
+1516,Stayfree Secure XL Size Sanitary Napkins,115.00,115.00,0.00,1160,20,5,0
+1517,Sugarfree Gold Low Calorie Sweetner,65.00,61.00,6.00,110,100,3,0
+1518,"Sugarfree Gold Low Calorie Sweetner ",125.00,118.00,5.00,100,100,6,0
+1519,Sugarfree Gold Low Calorie Sweetner,185.00,175.00,5.00,300,300,3,0
+1520,"Sugarfree Gold Low Calorie Sweetner ",270.00,251.00,7.00,50,50,6,0
+1521,"Sugarfree Natura Low Calorie Sweetner ",300.00,270.00,10.00,42,42,3,0
+1522,Sugarfree Natural Green Stevia Leaves Zero Calorie,75.00,75.00,0.00,100,100,2,0
+1523,Sugarlite 50% Less Calories Sugar Pouch,99.00,59.00,40.00,500,500,0,1
+1524,Suguna Active - DHA,72.00,62.00,13.00,348,6,4,0
+1525,Suguna Fit Egg,120.00,68.00,43.00,348,6,4,0
+1526,Suguna Heart- Omega3,72.00,62.00,13.00,348,6,4,0
+1527,Suguna Nourish Egg,62.00,62.00,0.00,696,12,0,1
+1528,"Suguna Nourish Egg ",72.00,60.00,16.00,348,6,0,1
+1529,"Suguna Sharp Egg ",72.00,62.00,13.00,348,6,3,0
+1530,Suguna Vitamin D Egg,75.00,62.00,17.00,348,6,0,1
+1531,Suhana Biryani Masala,66.00,66.00,0.00,50,50,6,0
+1532,Suhana Mutton Gravy Mix,45.00,45.00,0.00,80,80,4,0
+1533,Suhana Paneer Tikka Masala Mix,40.00,38.00,5.00,50,50,6,0
+1534,Suhana Spice Mix - Chicken Biryani,66.00,66.00,0.00,50,50,6,0
+1535,Sumeru Aloo Paratha,119.00,113.00,5.00,400,400,6,0
+1536,Sundrop Cocoa Nut Hazelnut Chocolatey Spread,120.00,120.00,0.00,160,160,6,0
+1537,Sundrop Super Lite Advanced - Sunflower Oil,215.00,215.00,0.00,1000,1,4,0
+1538,Sunfeast Dark Fantasy Bourbon Bliss,35.00,29.00,17.00,150,150,0,1
+1539,Sunfeast Dark Fantasy Bourbon Bliss,35.00,35.00,0.00,150,150,0,1
+1540,Sunfeast Dark Fantasy Choco Creme,80.00,58.00,27.00,300,300,4,0
+1541,Sunfeast Dark Fantasy Choco Fills,35.00,32.00,8.00,75,75,0,1
+1542,Sunfeast Dark Fantasy Choco Fills Cookies Packet,150.00,127.00,15.00,300,300,3,0
+1543,Sunfeast Dark Fantasy Vanilla Creme,80.00,68.00,15.00,300,300,6,0
+1544,Sunfeast Farmlite 5 Seed Digestive,60.00,60.00,0.00,250,250,2,0
+1545,Sunfeast Farmlite Nuts Digestive,70.00,62.00,11.00,250,250,6,0
+1546,Sunfeast Farmlite Oats & Almonds Biscuits Packet,60.00,54.00,10.00,150,150,3,0
+1547,Sunfeast Marie Light,23.00,20.00,13.00,200,200,1,0
+1548,Sunfeast Mom's Magic Cashew & Almond Biscuit,10.00,10.00,0.00,60,60,0,1
+1549,Sunfeast Mom's Magic Cashew & Almond Biscuits,120.00,102.00,15.00,600,600,6,0
+1550,Sunfeast Mom's Magic Cashew & Almond Cookies Packet,30.00,27.00,10.00,200,200,3,0
+1551,Sunfeast Mom's Magic Rich Butter Cookies,30.00,27.00,10.00,200,200,6,0
+1552,Sunfeast Nice Biscuit,25.00,22.00,12.00,150,150,0,1
+1553,Sunfeast Pasta Treat Pack of Tomato Cheese,28.00,23.00,17.00,65,65,0,1
+1554,Sunfeast Yippee Tricolor Pasta Seasoning,28.00,23.00,17.00,65,65,1,0
+1555,Sunfeast Yippee! Magic Masala Noodles,48.00,45.00,6.00,240,240,0,1
+1556,Sunfeast YiPPee! Magic Masala Noodles,70.00,63.00,10.00,405,405,3,0
+1557,Sunfeast Yippee! Mood Masala Noodles,60.00,43.00,28.00,260,260,3,0
+1558,Sunfeast YiPPee! Noodles - Magic Masala,96.00,91.00,5.00,540,540,4,0
+1559,Sunfeast Yippee! Pasta Treat - Sour Cream Onion,28.00,23.00,17.00,65,65,3,0
+1560,Sunfeast Yippee! Pasta Treat - Sour Cream Onion,28.00,25.00,10.00,65,65,1,0
+1561,Sunfeast Yippee! Power Up Atta Noodles,96.00,81.00,15.00,280,280,6,0
+1562,Sunfeast Yumfills Whoopie Pie,140.00,105.00,25.00,253,276,5,0
+1563,Sunsilk Lusciously Thick & Long Shampoo,249.00,234.00,6.00,340,340,6,0
+1564,Sunsilk Lusciously Thick & Long Shampoo,555.00,521.00,6.00,650,650,6,0
+1565,Sunsilk Stunning Black Shine Shampoo,555.00,521.00,6.00,650,650,6,0
+1566,"Super Saver Kolam Rice Sortex Clean ",700.00,630.00,10.00,5000,5,3,0
+1567,Surabhi Pure Camphor,50.00,49.00,2.00,25,25,6,0
+1568,Surf Excel Detergent Bar Value Pack,114.00,114.00,0.00,800,800,6,0
+1569,Surf Excel Easy Wash Detergent Liquid,170.00,169.00,0.00,1000,1,6,0
+1570,Surf Excel Easy Wash Detergent Powder,136.00,131.00,3.00,1000,1,0,1
+1571,Surf Excel Matic Front Load Detergent Liquid,225.00,221.00,1.00,1000,1,6,0
+1572,Surf Excel Matic Front Load Detergent Powder,530.00,507.00,4.00,2000,2,6,0
+1573,"Surf Excel Matic Powder Front Load ",810.00,750.00,7.00,4000,4,2,0
+1574,Surf Excel Matic Top Load,720.00,649.00,9.00,4000,4,4,0
+1575,Surf Excel Matic Top Load Detergent Powder,200.00,188.00,6.00,1000,1,1,0
+1576,Surf Excel Quick Wash,208.00,195.00,6.00,1000,1,0,1
+1577,Surf Excel Quick Wash,600.00,549.00,8.00,4000,4,1,0
+1578,Surf Excel Stain Eraser,18.00,18.00,0.00,150,150,1,0
+1579,Sweet Corn,36.00,30.00,16.00,116,2,3,0
+1580,Sweet Lime,30.00,25.00,16.00,116,2,3,0
+1581,"Sweet Potato ",38.00,32.00,15.00,500,500,3,0
+1582,Switz Paratha Puff,110.00,105.00,4.00,400,400,6,0
+1583,Switz Samosa Dough Sheets,90.00,86.00,4.00,50,50,6,0
+1584,Switz Spring Roll Dough Sheets,90.00,86.00,4.00,1160,20,6,0
+1585,Tata Salt,24.00,24.00,0.00,1000,1,6,0
+1586,Tata Salt Lite,40.00,36.00,10.00,1000,1,6,0
+1587,Tata Sampann High Protein Kali Urad,91.00,78.00,14.00,500,500,6,0
+1588,Tata Sampann High Protien Chana Dal - Split,64.00,64.00,0.00,500,500,0,1
+1589,Tata Sampann High Protien Kabuli Chana,94.00,94.00,0.00,500,500,1,0
+1590,Tata Sampann High Protien Toor Dal - Split,91.00,89.00,2.00,500,500,0,1
+1591,Tata Sampann kabuli chana,185.00,183.00,1.00,1000,500,4,0
+1592,Tata Sampann Kala Chana,64.00,64.00,0.00,500,500,5,0
+1593,Tata Sampann Kala Chana,125.00,125.00,0.00,1000,1,0,1
+1594,Tata Sampann Masoor Dal Stand,150.00,134.00,10.00,1000,1,4,0
+1595,"Tata Sampann Moong Chilka ",88.00,82.00,6.00,500,500,0,1
+1596,Tata Sampann Moong Dal Split,180.00,178.00,1.00,1000,200,5,0
+1597,Tata Sampann Poha,44.00,41.00,6.00,500,500,0,1
+1598,Tata Sampann Unpolished Chana Dal,95.00,89.00,6.00,1000,500,2,0
+1599,"Tata Sampann Unpolished Moong Dal ",92.00,88.00,4.00,500,500,4,0
+1600,Tata Sampann Unpolished Rajma (Chitra),134.00,125.00,6.00,500,500,6,0
+1601,Tata Sampann Unpolished Toor Dal/Arhar Dal,179.00,177.00,1.00,1000,200,0,1
+1602,Tata Sampann Unpolished Urad Whole,101.00,94.00,6.00,500,500,4,0
+1603,Tata Sampann Urad Dal Split,94.00,90.00,4.00,500,500,6,0
+1604,Tata Tea Gold,35.00,35.00,0.00,100,200,0,1
+1605,Tender Coconut,51.00,43.00,15.00,58,1,3,0
+1606,TGFC Basa Fillets,329.00,247.00,24.00,500,500,1,0
+1607,TGFC Bombay Duck Whole Cleaned,319.00,274.00,14.00,500,500,1,0
+1608,TGFC Catla Bengali Cut,290.00,204.00,29.00,500,500,1,0
+1609,TGFC Chicken Boneless Fresh Whole,261.00,222.00,14.00,500,500,1,0
+1610,TGFC Chicken Curry Cut Fresh,249.00,186.00,25.00,500,500,1,0
+1611,TGFC Rohu Bengali Cut,249.00,179.00,28.00,500,500,1,0
+1612,TGFC Tilapia Curry Cut,259.00,147.00,43.00,500,500,1,0
+1613,The Bake Shop Bread Crumbs,50.00,47.00,6.00,400,400,3,0
+1614,The Bake Shop Burger Buns,20.00,20.00,0.00,100,100,0,1
+1615,The Bake Shop Foot Long,40.00,40.00,0.00,200,200,1,0
+1616,The Bake Shop Jeera Ajwain Bread Sticks,60.00,56.00,6.00,100,100,6,0
+1617,The Bake Shop Jeera Khari,65.00,65.00,0.00,200,200,0,1
+1618,The Bake Shop Masala Cheese Crackers,95.00,89.00,6.00,100,100,3,0
+1619,The Bake Shop Masala Lavash,75.00,70.00,6.00,100,200,6,0
+1620,The Bake Shop Maska & Multigrain Cheese Crackers,130.00,116.00,10.00,100,150,3,0
+1621,The Bake Shop Maska Khari,65.00,61.00,6.00,200,100,0,1
+1622,The Bake Shop Methi Khari Simply Delicious,65.00,61.00,6.00,200,200,2,0
+1623,The Bake Shop Milk & Raisin Toast (Rusk),60.00,56.00,6.00,200,200,4,0
+1624,The Bake Shop Multi Grain Bread,65.00,65.00,0.00,400,400,0,1
+1625,The Bake Shop Pizza Base,30.00,30.00,0.00,150,150,1,0
+1626,The Bake Shop Pizza Base Whole Wheat,30.00,30.00,0.00,150,150,0,1
+1627,The Bake Shop Premium White Sandwich Bread,30.00,30.00,0.00,400,400,1,0
+1628,The Bake Shop Sesame Seed Crackers,130.00,116.00,10.00,100,150,4,0
+1629,The Bake Shop Whole Wheat Bread,40.00,40.00,0.00,400,400,0,1
+1630,The Bake Shop Whole Wheat Bread Sticks,60.00,56.00,6.00,100,100,1,0
+1631,The Bake Shop Whole Wheat Ladi Pav,40.00,40.00,0.00,200,200,0,1
+1632,The Bake Shop Whole Wheat Multigrain Lavash,75.00,70.00,6.00,100,200,3,0
+1633,The Bake Shop Whole Wheat Multigrain Toast (Rusk),60.00,56.00,6.00,200,200,2,0
+1634,The Bake Shop Whole Wheat Oats Khari,65.00,61.00,6.00,200,200,5,0
+1635,"The Bake Shop Whole Wheat Toast (Rusk) ",60.00,56.00,6.00,200,200,4,0
+1636,The Laughing Cow Cheese Cubes,150.00,150.00,0.00,200,200,4,0
+1637,The Laughing Cow Cheese Slices,155.00,155.00,0.00,200,200,2,0
+1638,The Laughing Cow Cheese Spread Plain,110.00,110.00,0.00,180,180,6,0
+1639,The Laughing Cow Plain Processed Cheese Block,150.00,150.00,0.00,200,200,6,0
+1640,The Whole Truth - 5 Grain Muesli No Added Sugar,325.00,260.00,20.00,350,350,6,0
+1641,"The Whole Truth - Nuts, Fruits & Seeds Muesli",325.00,260.00,20.00,350,350,6,0
+1642,The Whole Truth Cranberry Mini Protein Bar No Sugar,55.00,44.00,20.00,27,27,6,0
+1643,The Whole Truth Cranberry Protein Bar No Sugar,100.00,74.00,26.00,52,52,6,0
+1644,The Whole Truth Dark Chocolate Peanut Butter - Creamy,235.00,174.00,25.00,325,325,6,0
+1645,The Whole Truth Dark Chocolate Peanut Butter - Crunchy,235.00,188.00,20.00,325,325,5,0
+1646,The Whole Truth Double Cocoa Mini Protein Bar No Sugar,55.00,44.00,20.00,27,27,5,0
+1647,The Whole Truth Double Cocoa Protein Bar No Sugar,100.00,90.00,10.00,52,52,6,0
+1648,The Whole Truth Energy Bar Choco Cranberry Fudge,60.00,44.00,26.00,40,40,6,0
+1649,The Whole Truth Mini Protein Bar - Coconut Cocoa No Added Sugar,55.00,41.00,25.00,27,27,6,0
+1650,The Whole Truth Mini Protein Bar - Coffee Cocoa No Added Sugar,55.00,44.00,20.00,27,27,6,0
+1651,The Whole Truth Mini Protein Bar - Peanut Butter No Added Sugar,55.00,41.00,25.00,27,27,6,0
+1652,The Whole Truth Peanut Butter - Sweetened & Crunchy,215.00,172.00,20.00,325,325,6,0
+1653,The Whole Truth Peanut Butter - Unsweetened & Crunchy,185.00,148.00,20.00,325,325,0,1
+1654,The Whole Truth Peanut Butter With Dates - Creamy No Sugar,215.00,194.00,9.00,325,325,6,0
+1655,"The Whole Truth Peanut Cocoa Mini Protein Bar No Sugar ",55.00,41.00,25.00,27,27,6,0
+1656,The Whole Truth Peanut Cocoa Protein Bar No Sugar,100.00,74.00,26.00,52,52,6,0
+1657,The Whole Truth Vegan Almond Choco Fudge Energy Bar No Sugar,60.00,48.00,20.00,40,40,6,0
+1658,The Whole Truth Vegan Fig Apricot & Orange Energy Bar No Sugar,60.00,48.00,20.00,40,40,6,0
+1659,The Whole Truth Vegan Mocha Almond Fudge Energy Bar No Sugar,60.00,48.00,20.00,40,40,6,0
+1660,Tide Plus Extra Power Lemon & Mint Detergent Powder,215.00,211.00,1.00,2000,2,6,0
+1661,TilSona Til Oil,180.00,162.00,10.00,500,500,2,0
+1662,"Tomato Cherry ",35.00,29.00,17.00,200,200,3,0
+1663,Tomato Hybrid,42.00,35.00,16.00,1000,1,3,0
+1664,Tong Garden Salted Cocktail Nuts,295.00,266.00,9.00,160,160,5,0
+1665,Tong Garden Wasabi Coated Greenpeas Tin,200.00,178.00,11.00,180,180,6,0
+1666,Tong Garden Wasabi Green Peas,175.00,167.00,4.00,150,150,6,0
+1667,Top Ramen  Noodles Curry Veg Pouch,20.00,20.00,0.00,70,70,1,0
+1668,Top Ramen Chicken Noodles,60.00,54.00,10.00,280,280,1,0
+1669,Top Ramen Masala,91.00,82.00,9.00,560,560,0,1
+1670,Top Ramen Masala Oat Masala,80.00,72.00,10.00,280,280,6,0
+1671,"Top Ramen Noodles, Atta",80.00,80.00,0.00,280,280,1,0
+1672,Tresemme Keratin Smooth Conditioner,380.00,380.00,0.00,340,340,3,0
+1673,TRESemme Smooth And Shine Conditioner,210.00,182.00,13.00,190,190,1,0
+1674,TRESemme Smooth And Shine Conditioner,220.00,220.00,0.00,190,190,5,0
+1675,Ujala Superme For Super Whiteness Of Clothes,25.00,25.00,0.00,75,75,0,1
+1676,Unibic Almond & Oats Protein Bar,40.00,33.00,17.00,30,30,4,0
+1677,"Unibic Assorted Cookies ",149.00,137.00,8.00,450,450,6,0
+1678,Unibic Cashew Cookies,25.00,23.00,8.00,75,75,6,0
+1679,Unibic Choco Kiss Cookies,45.00,38.00,15.00,75,75,5,0
+1680,Unibic Choco Nut Cookies,25.00,23.00,8.00,75,75,0,1
+1681,Unibic Daily Digestive (Multigrain Cookies),30.00,28.00,6.00,75,75,6,0
+1682,Unibic Fruit & Nut Cookies,25.00,23.00,8.00,67,67,3,0
+1683,Unibic Fruit & Nut Real Cranberries & Almonds Protein Bar,40.00,33.00,17.00,30,30,6,0
+1684,Unibic Honey Oatmeal Cookies,25.00,23.00,8.00,75,75,6,0
+1685,"Unibic Oatmeal Digestive Cookies ",50.00,47.00,6.00,150,150,6,0
+1686,"Unibic Snack Bar - Multigrain, Choco",40.00,33.00,17.00,30,30,6,0
+1687,Unibic SugarFree - Butter Cookies,50.00,42.00,16.00,75,75,6,0
+1688,Unibic SugarFree - Oatmeal Cookies,50.00,42.00,16.00,75,75,3,0
+1689,Uno Playing Card Game,149.00,135.00,9.00,58,1,2,0
+1690,Vanish All in One Powder Detergent Booster,210.00,189.00,10.00,400,400,2,0
+1691,Vaseline Intensive Care Aloe Fresh,225.00,203.00,9.00,200,200,6,0
+1692,Vaseline Intensive Care Deep Moisture Body Lotion,325.00,325.00,0.00,400,400,4,0
+1693,Vaseline Original Skin Protecting Jelly,125.00,112.00,10.00,100,100,6,0
+1694,Vaseline Skin Protecting Jelly,79.00,68.00,13.00,50,50,6,0
+1695,Veeba Barbeque Sauce,149.00,137.00,8.00,330,330,6,0
+1696,Veeba Carrot & Cucumber Sandwich Spread,85.00,76.00,10.00,250,250,6,0
+1697,Veeba Cheese and Chilli Sandwich Spread,89.00,79.00,11.00,275,275,6,0
+1698,Veeba Chipolte Southwest Dressing,161.00,149.00,7.00,300,300,4,0
+1699,Veeba Eggless Mayonnaise,79.00,70.00,11.00,250,250,5,0
+1700,Veeba English Mustard,74.00,69.00,6.00,300,300,2,0
+1701,Veeba Favourites Eggless Burger Mayonnaise,69.00,63.00,8.00,250,250,0,1
+1702,Veeba Hot Sweet Tomato Chilli Sauce,104.00,83.00,20.00,500,500,3,0
+1703,Veeba Mint Mayonnaise,169.00,155.00,8.00,300,300,4,0
+1704,Veeba Pasta And Pizza Sauce,75.00,65.00,13.00,280,280,5,0
+1705,Veeba Peri Peri Sauce,161.00,161.00,0.00,300,300,6,0
+1706,Veeba Pizza Topping,75.00,70.00,6.00,280,280,4,0
+1707,Veeba Salsa Dip,119.00,111.00,6.00,360,360,6,0
+1708,Veeba Sriracha Chilli Garlic Sauce,149.00,137.00,8.00,320,320,5,0
+1709,Veeba Sweet Onion Sauce,141.00,121.00,14.00,350,350,4,0
+1710,Veeba Thousand Island Dressing,149.00,137.00,8.00,300,300,6,0
+1711,Veeba Truly Tomato Ketchup,99.00,79.00,20.00,500,500,6,0
+1712,Veet Full Body Waxing Kit,235.00,218.00,7.00,1160,20,6,0
+1713,Veet Full Body Waxing Kit For Dry Skin,235.00,218.00,7.00,1160,20,6,0
+1714,Veet Hair Removal Cream (Normal Skin),135.00,128.00,5.00,50,50,6,0
+1715,Veet Hair Removal Cream Dry Skin,135.00,128.00,5.00,50,50,5,0
+1716,Veet Sensitive Skin Hair Removal Cream,135.00,128.00,5.00,50,50,6,0
+1717,Vicks BabyRub,105.00,93.00,11.00,25,25,6,0
+1718,Vicks Cough Drops Menthol,20.00,20.00,0.00,1160,20,6,0
+1719,Vicks Inhaler with Keychain,105.00,95.00,9.00,116,2,4,0
+1720,Vicks Vaporub,85.00,77.00,9.00,25,25,6,0
+1721,Vicks VapoRub,145.00,129.00,11.00,50,50,2,0
+1722,Vim Dishwash Bar,23.00,22.00,4.00,300,300,0,1
+1723,Vim Dishwash Bar,45.00,45.00,0.00,600,600,0,1
+1724,Vim Dishwash Liquid Gel Lemon,185.00,175.00,5.00,750,750,1,0
+1725,"Watermelon ",58.00,49.00,15.00,58,1,3,0
+1726,Weikfield Baking Powder,22.00,22.00,0.00,50,50,6,0
+1727,Weikfield Baking Powder,33.00,32.00,3.00,100,100,6,0
+1728,Weikfield Baking Soda,30.00,29.00,3.00,100,100,6,0
+1729,Weikfield Cocoa Powder,70.00,65.00,7.00,50,50,6,0
+1730,Weikfield Cooker Cake Mix - Chocolate,95.00,89.00,6.00,150,150,6,0
+1731,Weikfield Cooker Cake Mix - Vanilla,95.00,95.00,0.00,150,150,6,0
+1732,Weikfield Drinking Chocolate Powder,65.00,58.00,10.00,100,100,6,0
+1733,Weikfield Falooda Mix - Kesar Pista,49.00,48.00,2.00,200,200,3,0
+1734,Weikfield Falooda Mix - Mango,49.00,48.00,2.00,200,200,0,1
+1735,Weikfield Tomato Salsa Instant Pasta,25.00,25.00,0.00,77,77,1,0
+1736,Weikfield Vanilla Custard Powder,142.00,128.00,9.00,500,500,3,0
+1737,Weikfield Vanilla Flavoured Custard Powder,37.00,37.00,0.00,100,100,6,0
+1738,Weikfield Veg Jelly Crystals - Mango,45.00,44.00,2.00,90,90,6,0
+1739,Weikfield Veg Jelly Crystals - Orange,45.00,44.00,2.00,90,90,6,0
+1740,Weikfield Veg Jelly Crystals - Raspberry,45.00,44.00,2.00,90,90,6,0
+1741,Weikfield Veg Jelly Crystals - Strawberry,45.00,44.00,2.00,90,90,6,0
+1742,"Whiskas Adult (+1 Year) Dry Cat Food, Ocean Fish Flavour",430.00,387.00,10.00,1200,1,6,0
+1743,Whiskas Adult +1 year Salmon in Gravy,250.00,225.00,10.00,85,1,3,0
+1744,Whiskas Adult Pocket Tuna Cat Food,410.00,410.00,0.00,1200,1,1,0
+1745,Whiskas Kitten (2-12 months) Dry Cat Food Food Ocean Fish,385.00,347.00,9.00,1100,1100,5,0
+1746,Whiskas Wetá Meal (Adult - Cat Food)á Chicken in Gravy,35.00,34.00,2.00,85,85,2,0
+1747,Whiskas Wetá Meal (Kitten - Cat Food)á Chicken in Gravy,35.00,33.00,5.00,85,85,2,0
+1748,Whisper Bindazzz Night Sanitary Pads XL Plus,185.00,185.00,0.00,870,15,0,1
+1749,Whisper Bindazzz Nights XL + Sanitary Pad,90.00,90.00,0.00,406,7,0,1
+1750,Whisper Choice Regular Sanitary Pads,90.00,87.00,3.00,58,20,0,1
+1751,Whisper Choice Regular Sanitary Pads,90.00,90.00,0.00,1160,20,6,0
+1752,Whisper Choice Regular Wing Sanitary Pad,30.00,30.00,0.00,406,7,2,0
+1753,"Whisper Choice Sanitary Pad ",32.00,29.00,9.00,406,7,0,1
+1754,Whisper Choice Ultra XL Sanitary Pad,133.00,130.00,2.00,1160,20,5,0
+1755,Whisper Daily Liners Clean and Fresh,105.00,105.00,0.00,1160,20,4,0
+1756,Whisper Ultra Clean Wings XL+  Pouch,449.00,415.00,7.00,44,44,6,0
+1757,Whisper Ultra Clean XL Plus Sanitary Pad,155.00,155.00,0.00,870,15,6,0
+1758,Whisper Ultra Clean XL Plus Sanitary Pad,175.00,175.00,0.00,870,15,5,0
+1759,Whisper Ultra Soft Air Fresh Sanitary Pads (XL) with Wings,315.00,315.00,0.00,30,30,4,0
+1760,Whisper Ultra Soft XL+ Sanitary Pads,330.00,323.00,2.00,30,30,6,0
+1761,Whisper Ultra Soft XL+ Sanitary Pads,555.00,555.00,0.00,60,60,1,0
+1762,Wingreens Cheesy Chipotle Sauce,99.00,50.00,49.00,130,130,1,0
+1763,Wingreens Farms Chipotle Dip,200.00,150.00,25.00,180,180,1,0
+1764,Wingreens Farms Tangy Cheese Pita Chips & Mexican Salsa Dip,60.00,51.00,15.00,70,70,1,0
+1765,"Woodwards Gripe Water ",50.00,50.00,0.00,130,130,4,0
+1766,Woodward's Gripe Water,75.00,75.00,0.00,200,200,6,0
+1767,Yoga Bar Breakfast Muesli - Almond Caramel (No Added Sugar),325.00,309.00,4.00,400,400,6,0
+1768,"Yoga Bar Breakfast Muesli - Chocolate & Cranberry ",325.00,309.00,4.00,400,400,6,0
+1769,Yoga Bar Breakfast Protein Bar - Blueberry Pie,50.00,44.00,12.00,50,50,1,0
+1770,Yoga Bar Multigrain Energy Bar Nuts And Seeds,40.00,35.00,12.00,38,38,4,0
+1771,Yoga Bar Peanut Butter Dark Chocolate Jar,249.00,249.00,0.00,400,400,4,0
+1772,Yogabar 100% Pure Peanut Butter Creamy & Yummy Unsweetened,229.00,206.00,10.00,400,400,6,0
+1773,Yogabar No Added Sugar Protein Bar Brownie,125.00,106.00,15.00,60,60,4,0
+1774,Yummiez American Sweet Corn,85.00,85.00,0.00,400,400,0,1
+1775,Yummiez Chicken Breakfast Sausages,150.00,150.00,0.00,250,250,3,0
+1776,Yummiez Chicken Garlic Fingers Pouch,250.00,250.00,0.00,400,400,5,0
+1777,Yummiez Green Peas,135.00,135.00,0.00,500,500,0,1
+1778,Yummiez Green Peas,250.00,250.00,0.00,1000,1,0,1
+1779,Yummiez Veg Cheese Fingers Pouch,230.00,230.00,0.00,400,400,4,0
+1780,Zama Organics Carrot,20.00,17.00,15.00,250,250,3,0
+1781,Zama Organics Sweet Potato,37.00,31.00,16.00,250,250,3,0
+1782,Zandu Balm,40.00,36.00,10.00,8,8,4,0
+1783,Zandu Balm,85.00,76.00,10.00,25,25,5,0
+1784,Zandu Balm Ulter Power For Strong Headache Bodyache & Cold,45.00,41.00,8.00,8,8,6,0
+1785,Zorabian Chicken Breast Boneless,145.00,133.00,8.00,250,250,3,0
+1786,"Zorabian Chicken Breast Boneless ",145.00,145.00,0.00,450,450,0,1
+1787,Zorabian Chicken Cubes,270.00,270.00,0.00,500,500,0,1
+1788,Zorabian Chicken Kheema Parathas,190.00,190.00,0.00,300,300,0,1
+1789,"Zorabian Chicken Leg Boneless ",250.00,250.00,0.00,450,450,0,1
+1790,Zorabian Chicken Legs Skinless,210.00,210.00,0.00,450,450,1,0
+1791,Zorabian Chicken Mince,250.00,250.00,0.00,450,450,0,1
+1792,Zorabian Chicken Smoked Ham,205.00,194.00,5.00,250,250,1,0
+1793,Zorabian Pre Cut Chicken Skinless (Half),165.00,165.00,0.00,500,500,1,0
+1794,Zucchini Green,35.00,29.00,17.00,250,250,3,0
+1795,Zucchini Yellow,42.00,35.00,16.00,250,500,3,0
